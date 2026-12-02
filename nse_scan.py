@@ -12,7 +12,12 @@ import csv, json, math, sys, time, datetime, urllib.request, statistics
 
 SCANNER = r"C:/Users/a/.claude/plugins/cache/day-trader-skill/day-trader-skill/2.0.0/trader-scanner"
 sys.path.insert(0, SCANNER)
-from scan import find_setups  # noqa: E402  (same setup rules as the skill)
+try:
+    from scan import find_setups  # noqa: E402  (same setup rules as the skill)
+except ImportError:  # laptop-only plugin; cloud sessions only need the helpers (morning.py)
+    def find_setups(closes):
+        raise SystemExit("nse_scan.py's own scan needs scan.py from the trader-scanner plugin "
+                         "(laptop only). morning.py does not need it.")
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 UA = {"User-Agent": "Mozilla/5.0"}

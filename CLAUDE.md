@@ -49,4 +49,5 @@ Always deduct round-trip Indian charges before calculating net reward-to-risk:
 - The user may run this project from a cloud session on their phone while the laptop is off. Read notes/*.md first: they are the working notes and lessons (pressure check, trend, stop placement, early exit, order-type wording, ruthless answers, Groww connector).
 - Daily: "start for today" = Groww balance (connector) + `python morning.py` + one Groww ticket. "check now" = fresh candles, volume, pressure, VWAP, Nifty for the open trade. All times IST (scripts use IST themselves).
 - No trade monitor or ntfy in the cloud (app/server.py is laptop-only). Log trades by editing trader/journal.json directly (same fields as existing entries), then update capital here and in nse_scan.py, then commit and push so the laptop can pull.
+- Cloud sessions must use the "NSE-Intraday" cloud environment (allows query2.finance.yahoo.com and news.google.com; the Default environment blocks both). nse_scan.py's own scan needs the laptop-only scan.py plugin; morning.py does not.
 - trader/bars5m_cache.json is not in git (backtests are laptop-only); morning.py does not need it.
