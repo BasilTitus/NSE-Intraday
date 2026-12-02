@@ -1,0 +1,4803 @@
+{
+ "generated": "2026-11-20T13:21",
+ "sessions": [
+  "2026-08-24",
+  "2026-11-18"
+ ],
+ "slippage_pct": 0.03,
+ "min_n": 20,
+ "stats": {
+  "Gap fade (toward fill)|ABB.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 40,
+   "win": 40,
+   "avg": -222,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ADANIENSOL.NS": {
+   "n": 7,
+   "target": 29,
+   "stop": 29,
+   "win": 29,
+   "avg": -304,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ADANIENT.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 17,
+   "win": 33,
+   "avg": -95,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ADANIGREEN.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 50,
+   "win": 0,
+   "avg": -1176,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ADANIPORTS.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 40,
+   "avg": -447,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ADANIPOWER.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 33,
+   "win": 67,
+   "avg": 263,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|AMBUJACEM.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 40,
+   "win": 20,
+   "avg": -604,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|APOLLOHOSP.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 0,
+   "win": 29,
+   "avg": -173,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ASIANPAINT.NS": {
+   "n": 12,
+   "target": 0,
+   "stop": 42,
+   "win": 58,
+   "avg": -218,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|AXISBANK.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 50,
+   "win": 25,
+   "avg": -358,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BSE.NS": {
+   "n": 3,
+   "target": 33,
+   "stop": 0,
+   "win": 67,
+   "avg": 480,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BAJAJ-AUTO.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 0,
+   "win": 75,
+   "avg": 494,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BAJFINANCE.NS": {
+   "n": 11,
+   "target": 18,
+   "stop": 9,
+   "win": 55,
+   "avg": 191,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BAJAJFINSV.NS": {
+   "n": 7,
+   "target": 14,
+   "stop": 0,
+   "win": 86,
+   "avg": 543,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BAJAJHLDNG.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 75,
+   "win": 0,
+   "avg": -1270,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BANKBARODA.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 217,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BEL.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 60,
+   "avg": -61,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BPCL.NS": {
+   "n": 10,
+   "target": 20,
+   "stop": 10,
+   "win": 70,
+   "avg": 374,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BHARTIARTL.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 811,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BOSCHLTD.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 0,
+   "avg": -430,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|BRITANNIA.NS": {
+   "n": 2,
+   "target": 50,
+   "stop": 0,
+   "win": 50,
+   "avg": 335,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|CGPOWER.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 60,
+   "avg": 459,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|CANBK.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": -22,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|CHOLAFIN.NS": {
+   "n": 11,
+   "target": 18,
+   "stop": 36,
+   "win": 55,
+   "avg": 70,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|CIPLA.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 0,
+   "win": 75,
+   "avg": 406,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|COALINDIA.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": -239,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|CUMMINSIND.NS": {
+   "n": 9,
+   "target": 11,
+   "stop": 56,
+   "win": 22,
+   "avg": -342,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|DLF.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 71,
+   "win": 14,
+   "avg": -819,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|DIVISLAB.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": -97,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|DRREDDY.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 100,
+   "win": 0,
+   "avg": -1101,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|EICHERMOT.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 25,
+   "win": 50,
+   "avg": -105,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ETERNAL.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 50,
+   "avg": 335,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|GAIL.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 33,
+   "avg": 223,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|GODREJCP.NS": {
+   "n": 7,
+   "target": 14,
+   "stop": 0,
+   "win": 57,
+   "avg": 227,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|GRASIM.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 0,
+   "win": 100,
+   "avg": 700,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HCLTECH.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": 172,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HDFCAMC.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 33,
+   "win": 0,
+   "avg": -517,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HDFCBANK.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 50,
+   "avg": 22,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HDFCLIFE.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 67,
+   "win": 33,
+   "avg": -422,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HINDALCO.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 57,
+   "avg": -57,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HAL.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "win": 25,
+   "avg": -204,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HINDUNILVR.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 25,
+   "avg": -274,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HINDZINC.NS": {
+   "n": 14,
+   "target": 0,
+   "stop": 29,
+   "win": 14,
+   "avg": -453,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|POWERINDIA.NS": {
+   "n": 7,
+   "target": 14,
+   "stop": 14,
+   "win": 57,
+   "avg": -40,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|HYUNDAI.NS": {
+   "n": 9,
+   "target": 22,
+   "stop": 22,
+   "win": 33,
+   "avg": -72,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ICICIBANK.NS": {
+   "n": 3,
+   "target": 33,
+   "stop": 0,
+   "win": 100,
+   "avg": 640,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ITC.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 356,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|IOC.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 17,
+   "win": 83,
+   "avg": 434,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|IRFC.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 20,
+   "win": 60,
+   "avg": 194,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|INFY.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 33,
+   "win": 50,
+   "avg": -267,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|INDIGO.NS": {
+   "n": 10,
+   "target": 0,
+   "stop": 40,
+   "win": 40,
+   "avg": -277,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|JSWSTEEL.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 50,
+   "avg": -192,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|JINDALSTEL.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 0,
+   "win": 86,
+   "avg": 501,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|JIOFIN.NS": {
+   "n": 7,
+   "target": 14,
+   "stop": 43,
+   "win": 29,
+   "avg": -267,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|KOTAKBANK.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 50,
+   "win": 50,
+   "avg": -234,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|LTM.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 33,
+   "avg": -46,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|LT.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 50,
+   "win": 50,
+   "avg": -534,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|M&M.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 0,
+   "win": 60,
+   "avg": 459,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|MARUTI.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 0,
+   "avg": -365,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|MAXHEALTH.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 0,
+   "win": 40,
+   "avg": 197,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|MAZDOCK.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 50,
+   "win": 50,
+   "avg": -371,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|MUTHOOTFIN.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 25,
+   "win": 50,
+   "avg": -239,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|NTPC.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 67,
+   "avg": 532,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|NESTLEIND.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 50,
+   "win": 50,
+   "avg": 85,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ONGC.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "win": 25,
+   "avg": -339,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|PIDILITIND.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 11,
+   "win": 44,
+   "avg": 48,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|POLYCAB.NS": {
+   "n": 3,
+   "target": 33,
+   "stop": 0,
+   "win": 33,
+   "avg": 454,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|PFC.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 43,
+   "win": 14,
+   "avg": -816,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|POWERGRID.NS": {
+   "n": 7,
+   "target": 14,
+   "stop": 0,
+   "win": 71,
+   "avg": 82,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|PNB.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": 205,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|RELIANCE.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 25,
+   "win": 25,
+   "avg": -205,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SBILIFE.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 40,
+   "avg": -247,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|MOTHERSON.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 40,
+   "win": 40,
+   "avg": -218,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SHRIRAMFIN.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 14,
+   "win": 57,
+   "avg": 150,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ENRIN.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 67,
+   "avg": 359,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SIEMENS.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 20,
+   "avg": -354,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SOLARINDS.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 33,
+   "avg": 192,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SBIN.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 25,
+   "avg": -11,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|SUNPHARMA.NS": {
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "win": 0,
+   "avg": -318,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TVSMOTOR.NS": {
+   "n": 2,
+   "target": 50,
+   "stop": 0,
+   "win": 50,
+   "avg": 608,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TATACAP.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 0,
+   "win": 25,
+   "avg": -449,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TCS.NS": {
+   "n": 12,
+   "target": 0,
+   "stop": 17,
+   "win": 42,
+   "avg": -142,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TATACONSUM.NS": {
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 78,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TMCV.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 43,
+   "avg": 20,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TMPV.NS": {
+   "n": 5,
+   "target": 40,
+   "stop": 20,
+   "win": 60,
+   "avg": 478,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TATAPOWER.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 43,
+   "avg": -291,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TATASTEEL.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 40,
+   "avg": -47,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TECHM.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 0,
+   "win": 60,
+   "avg": 349,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TITAN.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 67,
+   "avg": 73,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TORNTPHARM.NS": {
+   "n": 1,
+   "target": 0,
+   "stop": 100,
+   "win": 0,
+   "avg": -1463,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|TRENT.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 60,
+   "avg": 6,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ULTRACEMCO.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 67,
+   "avg": 317,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|UNIONBANK.NS": {
+   "n": 11,
+   "target": 9,
+   "stop": 27,
+   "win": 55,
+   "avg": -11,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|VBL.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 0,
+   "win": 80,
+   "avg": 393,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|VAML.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 67,
+   "win": 17,
+   "avg": -908,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|VEDL.NS": {
+   "n": 5,
+   "target": 40,
+   "stop": 0,
+   "win": 60,
+   "avg": 429,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|IDEA.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 50,
+   "win": 50,
+   "avg": -135,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|WIPRO.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 11,
+   "win": 56,
+   "avg": 51,
+   "reliable": false
+  },
+  "Gap fade (toward fill)|ZYDUSLIFE.NS": {
+   "n": 4,
+   "target": 50,
+   "stop": 50,
+   "win": 50,
+   "avg": 525,
+   "reliable": false
+  },
+  "VWAP rejection (short)|ABB.NS": {
+   "n": 31,
+   "target": 10,
+   "stop": 45,
+   "win": 39,
+   "avg": -114,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ADANIENSOL.NS": {
+   "n": 29,
+   "target": 17,
+   "stop": 52,
+   "win": 31,
+   "avg": -275,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ADANIENT.NS": {
+   "n": 28,
+   "target": 39,
+   "stop": 32,
+   "win": 61,
+   "avg": 139,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ADANIGREEN.NS": {
+   "n": 25,
+   "target": 20,
+   "stop": 48,
+   "win": 40,
+   "avg": -45,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ADANIPORTS.NS": {
+   "n": 29,
+   "target": 38,
+   "stop": 38,
+   "win": 52,
+   "avg": 32,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ADANIPOWER.NS": {
+   "n": 31,
+   "target": 13,
+   "stop": 55,
+   "win": 39,
+   "avg": -247,
+   "reliable": true
+  },
+  "VWAP rejection (short)|AMBUJACEM.NS": {
+   "n": 32,
+   "target": 31,
+   "stop": 47,
+   "win": 41,
+   "avg": -114,
+   "reliable": true
+  },
+  "VWAP rejection (short)|APOLLOHOSP.NS": {
+   "n": 29,
+   "target": 14,
+   "stop": 31,
+   "win": 38,
+   "avg": -97,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ASIANPAINT.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 52,
+   "win": 29,
+   "avg": -250,
+   "reliable": true
+  },
+  "VWAP rejection (short)|DMART.NS": {
+   "n": 39,
+   "target": 21,
+   "stop": 46,
+   "win": 36,
+   "avg": -64,
+   "reliable": true
+  },
+  "VWAP rejection (short)|AXISBANK.NS": {
+   "n": 31,
+   "target": 13,
+   "stop": 52,
+   "win": 29,
+   "avg": -250,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BSE.NS": {
+   "n": 28,
+   "target": 18,
+   "stop": 43,
+   "win": 39,
+   "avg": 28,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BAJAJ-AUTO.NS": {
+   "n": 29,
+   "target": 31,
+   "stop": 38,
+   "win": 45,
+   "avg": -5,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BAJFINANCE.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 42,
+   "win": 45,
+   "avg": 33,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BAJAJFINSV.NS": {
+   "n": 34,
+   "target": 26,
+   "stop": 29,
+   "win": 44,
+   "avg": -44,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BAJAJHLDNG.NS": {
+   "n": 29,
+   "target": 28,
+   "stop": 28,
+   "win": 55,
+   "avg": 111,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BANKBARODA.NS": {
+   "n": 29,
+   "target": 14,
+   "stop": 52,
+   "win": 34,
+   "avg": -263,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BEL.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 52,
+   "win": 35,
+   "avg": -140,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BPCL.NS": {
+   "n": 27,
+   "target": 30,
+   "stop": 41,
+   "win": 44,
+   "avg": -9,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BHARTIARTL.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 59,
+   "win": 26,
+   "avg": -261,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BOSCHLTD.NS": {
+   "n": 34,
+   "target": 24,
+   "stop": 53,
+   "win": 32,
+   "avg": -148,
+   "reliable": true
+  },
+  "VWAP rejection (short)|BRITANNIA.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 48,
+   "win": 39,
+   "avg": -54,
+   "reliable": true
+  },
+  "VWAP rejection (short)|CGPOWER.NS": {
+   "n": 29,
+   "target": 21,
+   "stop": 59,
+   "win": 38,
+   "avg": -165,
+   "reliable": true
+  },
+  "VWAP rejection (short)|CANBK.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 41,
+   "win": 37,
+   "avg": -185,
+   "reliable": true
+  },
+  "VWAP rejection (short)|CHOLAFIN.NS": {
+   "n": 31,
+   "target": 26,
+   "stop": 45,
+   "win": 45,
+   "avg": -33,
+   "reliable": true
+  },
+  "VWAP rejection (short)|CIPLA.NS": {
+   "n": 39,
+   "target": 13,
+   "stop": 41,
+   "win": 36,
+   "avg": -187,
+   "reliable": true
+  },
+  "VWAP rejection (short)|COALINDIA.NS": {
+   "n": 31,
+   "target": 35,
+   "stop": 23,
+   "win": 58,
+   "avg": 156,
+   "reliable": true
+  },
+  "VWAP rejection (short)|CUMMINSIND.NS": {
+   "n": 28,
+   "target": 11,
+   "stop": 32,
+   "win": 32,
+   "avg": -140,
+   "reliable": true
+  },
+  "VWAP rejection (short)|DLF.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 42,
+   "win": 33,
+   "avg": -159,
+   "reliable": true
+  },
+  "VWAP rejection (short)|DIVISLAB.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 36,
+   "win": 30,
+   "avg": -127,
+   "reliable": true
+  },
+  "VWAP rejection (short)|DRREDDY.NS": {
+   "n": 23,
+   "target": 9,
+   "stop": 57,
+   "win": 22,
+   "avg": -313,
+   "reliable": true
+  },
+  "VWAP rejection (short)|EICHERMOT.NS": {
+   "n": 34,
+   "target": 15,
+   "stop": 41,
+   "win": 35,
+   "avg": -158,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ETERNAL.NS": {
+   "n": 29,
+   "target": 34,
+   "stop": 31,
+   "win": 45,
+   "avg": 104,
+   "reliable": true
+  },
+  "VWAP rejection (short)|GAIL.NS": {
+   "n": 34,
+   "target": 15,
+   "stop": 35,
+   "win": 41,
+   "avg": -118,
+   "reliable": true
+  },
+  "VWAP rejection (short)|GODREJCP.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 45,
+   "win": 42,
+   "avg": -149,
+   "reliable": true
+  },
+  "VWAP rejection (short)|GRASIM.NS": {
+   "n": 37,
+   "target": 22,
+   "stop": 41,
+   "win": 41,
+   "avg": -117,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HCLTECH.NS": {
+   "n": 28,
+   "target": 25,
+   "stop": 39,
+   "win": 46,
+   "avg": 46,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HDFCAMC.NS": {
+   "n": 34,
+   "target": 26,
+   "stop": 38,
+   "win": 47,
+   "avg": -60,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HDFCBANK.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 39,
+   "win": 50,
+   "avg": -81,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HDFCLIFE.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 43,
+   "win": 43,
+   "avg": -37,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HINDALCO.NS": {
+   "n": 28,
+   "target": 25,
+   "stop": 46,
+   "win": 43,
+   "avg": -70,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HAL.NS": {
+   "n": 31,
+   "target": 26,
+   "stop": 61,
+   "win": 39,
+   "avg": -84,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HINDUNILVR.NS": {
+   "n": 32,
+   "target": 22,
+   "stop": 41,
+   "win": 41,
+   "avg": -74,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HINDZINC.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 38,
+   "win": 42,
+   "avg": -100,
+   "reliable": true
+  },
+  "VWAP rejection (short)|POWERINDIA.NS": {
+   "n": 27,
+   "target": 11,
+   "stop": 33,
+   "win": 52,
+   "avg": -5,
+   "reliable": true
+  },
+  "VWAP rejection (short)|HYUNDAI.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 33,
+   "win": 48,
+   "avg": -7,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ICICIBANK.NS": {
+   "n": 28,
+   "target": 29,
+   "stop": 36,
+   "win": 57,
+   "avg": 16,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ITC.NS": {
+   "n": 30,
+   "target": 13,
+   "stop": 43,
+   "win": 43,
+   "avg": -57,
+   "reliable": true
+  },
+  "VWAP rejection (short)|IOC.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 39,
+   "win": 39,
+   "avg": -119,
+   "reliable": true
+  },
+  "VWAP rejection (short)|IRFC.NS": {
+   "n": 26,
+   "target": 23,
+   "stop": 15,
+   "win": 73,
+   "avg": 328,
+   "reliable": true
+  },
+  "VWAP rejection (short)|INFY.NS": {
+   "n": 32,
+   "target": 38,
+   "stop": 31,
+   "win": 56,
+   "avg": 185,
+   "reliable": true
+  },
+  "VWAP rejection (short)|INDIGO.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 47,
+   "win": 37,
+   "avg": -104,
+   "reliable": true
+  },
+  "VWAP rejection (short)|JSWSTEEL.NS": {
+   "n": 33,
+   "target": 30,
+   "stop": 33,
+   "win": 52,
+   "avg": 64,
+   "reliable": true
+  },
+  "VWAP rejection (short)|JINDALSTEL.NS": {
+   "n": 24,
+   "target": 17,
+   "stop": 38,
+   "win": 42,
+   "avg": -129,
+   "reliable": true
+  },
+  "VWAP rejection (short)|JIOFIN.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 37,
+   "win": 53,
+   "avg": -45,
+   "reliable": true
+  },
+  "VWAP rejection (short)|KOTAKBANK.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 41,
+   "win": 37,
+   "avg": -146,
+   "reliable": true
+  },
+  "VWAP rejection (short)|LTM.NS": {
+   "n": 21,
+   "target": 29,
+   "stop": 48,
+   "win": 43,
+   "avg": -27,
+   "reliable": true
+  },
+  "VWAP rejection (short)|LT.NS": {
+   "n": 31,
+   "target": 16,
+   "stop": 61,
+   "win": 32,
+   "avg": -181,
+   "reliable": true
+  },
+  "VWAP rejection (short)|M&M.NS": {
+   "n": 32,
+   "target": 12,
+   "stop": 38,
+   "win": 44,
+   "avg": -62,
+   "reliable": true
+  },
+  "VWAP rejection (short)|MARUTI.NS": {
+   "n": 33,
+   "target": 27,
+   "stop": 48,
+   "win": 30,
+   "avg": -152,
+   "reliable": true
+  },
+  "VWAP rejection (short)|MAXHEALTH.NS": {
+   "n": 33,
+   "target": 15,
+   "stop": 55,
+   "win": 30,
+   "avg": -270,
+   "reliable": true
+  },
+  "VWAP rejection (short)|MAZDOCK.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 27,
+   "win": 58,
+   "avg": 100,
+   "reliable": true
+  },
+  "VWAP rejection (short)|MUTHOOTFIN.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 48,
+   "win": 39,
+   "avg": -74,
+   "reliable": true
+  },
+  "VWAP rejection (short)|NTPC.NS": {
+   "n": 32,
+   "target": 25,
+   "stop": 59,
+   "win": 25,
+   "avg": -218,
+   "reliable": true
+  },
+  "VWAP rejection (short)|NESTLEIND.NS": {
+   "n": 35,
+   "target": 17,
+   "stop": 34,
+   "win": 49,
+   "avg": -3,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ONGC.NS": {
+   "n": 30,
+   "target": 17,
+   "stop": 37,
+   "win": 27,
+   "avg": -135,
+   "reliable": true
+  },
+  "VWAP rejection (short)|PIDILITIND.NS": {
+   "n": 31,
+   "target": 13,
+   "stop": 42,
+   "win": 32,
+   "avg": -171,
+   "reliable": true
+  },
+  "VWAP rejection (short)|POLYCAB.NS": {
+   "n": 31,
+   "target": 16,
+   "stop": 48,
+   "win": 39,
+   "avg": -177,
+   "reliable": true
+  },
+  "VWAP rejection (short)|PFC.NS": {
+   "n": 29,
+   "target": 17,
+   "stop": 48,
+   "win": 38,
+   "avg": -104,
+   "reliable": true
+  },
+  "VWAP rejection (short)|POWERGRID.NS": {
+   "n": 26,
+   "target": 23,
+   "stop": 54,
+   "win": 38,
+   "avg": -115,
+   "reliable": true
+  },
+  "VWAP rejection (short)|PNB.NS": {
+   "n": 22,
+   "target": 9,
+   "stop": 50,
+   "win": 32,
+   "avg": -199,
+   "reliable": true
+  },
+  "VWAP rejection (short)|RELIANCE.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 52,
+   "win": 33,
+   "avg": -132,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SBILIFE.NS": {
+   "n": 31,
+   "target": 32,
+   "stop": 42,
+   "win": 45,
+   "avg": -1,
+   "reliable": true
+  },
+  "VWAP rejection (short)|MOTHERSON.NS": {
+   "n": 29,
+   "target": 31,
+   "stop": 34,
+   "win": 59,
+   "avg": 179,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SHRIRAMFIN.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 39,
+   "win": 42,
+   "avg": 63,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ENRIN.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 38,
+   "win": 54,
+   "avg": 162,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SIEMENS.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 41,
+   "win": 44,
+   "avg": -39,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SOLARINDS.NS": {
+   "n": 27,
+   "target": 30,
+   "stop": 30,
+   "win": 41,
+   "avg": 32,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SBIN.NS": {
+   "n": 26,
+   "target": 27,
+   "stop": 38,
+   "win": 54,
+   "avg": -29,
+   "reliable": true
+  },
+  "VWAP rejection (short)|SUNPHARMA.NS": {
+   "n": 30,
+   "target": 10,
+   "stop": 43,
+   "win": 37,
+   "avg": -138,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TVSMOTOR.NS": {
+   "n": 28,
+   "target": 25,
+   "stop": 32,
+   "win": 57,
+   "avg": 156,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TATACAP.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 38,
+   "win": 41,
+   "avg": -64,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TCS.NS": {
+   "n": 29,
+   "target": 21,
+   "stop": 41,
+   "win": 41,
+   "avg": -129,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TATACONSUM.NS": {
+   "n": 33,
+   "target": 12,
+   "stop": 36,
+   "win": 45,
+   "avg": -128,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TMCV.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 35,
+   "win": 32,
+   "avg": -137,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TMPV.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 50,
+   "win": 41,
+   "avg": -99,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TATAPOWER.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 34,
+   "win": 46,
+   "avg": -32,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TATASTEEL.NS": {
+   "n": 35,
+   "target": 6,
+   "stop": 51,
+   "win": 34,
+   "avg": -267,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TECHM.NS": {
+   "n": 29,
+   "target": 14,
+   "stop": 34,
+   "win": 41,
+   "avg": -105,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TITAN.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 43,
+   "win": 49,
+   "avg": -22,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TORNTPHARM.NS": {
+   "n": 39,
+   "target": 28,
+   "stop": 41,
+   "win": 49,
+   "avg": -44,
+   "reliable": true
+  },
+  "VWAP rejection (short)|TRENT.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 43,
+   "win": 40,
+   "avg": 21,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ULTRACEMCO.NS": {
+   "n": 30,
+   "target": 27,
+   "stop": 53,
+   "win": 37,
+   "avg": -192,
+   "reliable": true
+  },
+  "VWAP rejection (short)|UNIONBANK.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 57,
+   "win": 33,
+   "avg": -186,
+   "reliable": true
+  },
+  "VWAP rejection (short)|VBL.NS": {
+   "n": 31,
+   "target": 16,
+   "stop": 32,
+   "win": 55,
+   "avg": 216,
+   "reliable": true
+  },
+  "VWAP rejection (short)|VAML.NS": {
+   "n": 30,
+   "target": 17,
+   "stop": 50,
+   "win": 37,
+   "avg": -169,
+   "reliable": true
+  },
+  "VWAP rejection (short)|VEDL.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 33,
+   "win": 47,
+   "avg": 17,
+   "reliable": true
+  },
+  "VWAP rejection (short)|IDEA.NS": {
+   "n": 24,
+   "target": 12,
+   "stop": 29,
+   "win": 42,
+   "avg": 8,
+   "reliable": true
+  },
+  "VWAP rejection (short)|WIPRO.NS": {
+   "n": 32,
+   "target": 16,
+   "stop": 34,
+   "win": 56,
+   "avg": 11,
+   "reliable": true
+  },
+  "VWAP rejection (short)|ZYDUSLIFE.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 37,
+   "win": 50,
+   "avg": 9,
+   "reliable": true
+  },
+  "Short opening-range break|ABB.NS": {
+   "n": 32,
+   "target": 3,
+   "stop": 59,
+   "win": 28,
+   "avg": -270,
+   "reliable": true
+  },
+  "Short opening-range break|ADANIENSOL.NS": {
+   "n": 33,
+   "target": 30,
+   "stop": 42,
+   "win": 52,
+   "avg": 202,
+   "reliable": true
+  },
+  "Short opening-range break|ADANIENT.NS": {
+   "n": 39,
+   "target": 31,
+   "stop": 44,
+   "win": 51,
+   "avg": 87,
+   "reliable": true
+  },
+  "Short opening-range break|ADANIGREEN.NS": {
+   "n": 26,
+   "target": 38,
+   "stop": 46,
+   "win": 46,
+   "avg": 150,
+   "reliable": true
+  },
+  "Short opening-range break|ADANIPORTS.NS": {
+   "n": 33,
+   "target": 30,
+   "stop": 45,
+   "win": 45,
+   "avg": 2,
+   "reliable": true
+  },
+  "Short opening-range break|ADANIPOWER.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 39,
+   "win": 48,
+   "avg": 54,
+   "reliable": true
+  },
+  "Short opening-range break|AMBUJACEM.NS": {
+   "n": 38,
+   "target": 32,
+   "stop": 42,
+   "win": 53,
+   "avg": 76,
+   "reliable": true
+  },
+  "Short opening-range break|APOLLOHOSP.NS": {
+   "n": 26,
+   "target": 15,
+   "stop": 46,
+   "win": 46,
+   "avg": -52,
+   "reliable": true
+  },
+  "Short opening-range break|ASIANPAINT.NS": {
+   "n": 46,
+   "target": 20,
+   "stop": 57,
+   "win": 37,
+   "avg": -200,
+   "reliable": true
+  },
+  "Short opening-range break|DMART.NS": {
+   "n": 38,
+   "target": 13,
+   "stop": 53,
+   "win": 32,
+   "avg": -198,
+   "reliable": true
+  },
+  "Short opening-range break|AXISBANK.NS": {
+   "n": 32,
+   "target": 12,
+   "stop": 62,
+   "win": 19,
+   "avg": -300,
+   "reliable": true
+  },
+  "Short opening-range break|BSE.NS": {
+   "n": 34,
+   "target": 24,
+   "stop": 41,
+   "win": 44,
+   "avg": -24,
+   "reliable": true
+  },
+  "Short opening-range break|BAJAJ-AUTO.NS": {
+   "n": 32,
+   "target": 22,
+   "stop": 38,
+   "win": 53,
+   "avg": 29,
+   "reliable": true
+  },
+  "Short opening-range break|BAJFINANCE.NS": {
+   "n": 29,
+   "target": 14,
+   "stop": 38,
+   "win": 48,
+   "avg": -69,
+   "reliable": true
+  },
+  "Short opening-range break|BAJAJFINSV.NS": {
+   "n": 38,
+   "target": 16,
+   "stop": 39,
+   "win": 50,
+   "avg": 12,
+   "reliable": true
+  },
+  "Short opening-range break|BAJAJHLDNG.NS": {
+   "n": 29,
+   "target": 28,
+   "stop": 38,
+   "win": 34,
+   "avg": -85,
+   "reliable": true
+  },
+  "Short opening-range break|BANKBARODA.NS": {
+   "n": 32,
+   "target": 16,
+   "stop": 50,
+   "win": 41,
+   "avg": -101,
+   "reliable": true
+  },
+  "Short opening-range break|BEL.NS": {
+   "n": 37,
+   "target": 27,
+   "stop": 38,
+   "win": 38,
+   "avg": 9,
+   "reliable": true
+  },
+  "Short opening-range break|BPCL.NS": {
+   "n": 41,
+   "target": 20,
+   "stop": 51,
+   "win": 34,
+   "avg": -168,
+   "reliable": true
+  },
+  "Short opening-range break|BHARTIARTL.NS": {
+   "n": 33,
+   "target": 12,
+   "stop": 52,
+   "win": 45,
+   "avg": -213,
+   "reliable": true
+  },
+  "Short opening-range break|BOSCHLTD.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 52,
+   "win": 39,
+   "avg": -66,
+   "reliable": true
+  },
+  "Short opening-range break|BRITANNIA.NS": {
+   "n": 39,
+   "target": 23,
+   "stop": 44,
+   "win": 44,
+   "avg": -83,
+   "reliable": true
+  },
+  "Short opening-range break|CGPOWER.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 36,
+   "win": 55,
+   "avg": 66,
+   "reliable": true
+  },
+  "Short opening-range break|CANBK.NS": {
+   "n": 29,
+   "target": 31,
+   "stop": 31,
+   "win": 52,
+   "avg": 61,
+   "reliable": true
+  },
+  "Short opening-range break|CHOLAFIN.NS": {
+   "n": 36,
+   "target": 22,
+   "stop": 47,
+   "win": 44,
+   "avg": -166,
+   "reliable": true
+  },
+  "Short opening-range break|CIPLA.NS": {
+   "n": 41,
+   "target": 7,
+   "stop": 61,
+   "win": 34,
+   "avg": -237,
+   "reliable": true
+  },
+  "Short opening-range break|COALINDIA.NS": {
+   "n": 39,
+   "target": 26,
+   "stop": 36,
+   "win": 46,
+   "avg": -60,
+   "reliable": true
+  },
+  "Short opening-range break|CUMMINSIND.NS": {
+   "n": 31,
+   "target": 16,
+   "stop": 55,
+   "win": 29,
+   "avg": -220,
+   "reliable": true
+  },
+  "Short opening-range break|DLF.NS": {
+   "n": 30,
+   "target": 13,
+   "stop": 70,
+   "win": 20,
+   "avg": -384,
+   "reliable": true
+  },
+  "Short opening-range break|DIVISLAB.NS": {
+   "n": 30,
+   "target": 17,
+   "stop": 43,
+   "win": 40,
+   "avg": -106,
+   "reliable": true
+  },
+  "Short opening-range break|DRREDDY.NS": {
+   "n": 31,
+   "target": 10,
+   "stop": 74,
+   "win": 19,
+   "avg": -357,
+   "reliable": true
+  },
+  "Short opening-range break|EICHERMOT.NS": {
+   "n": 37,
+   "target": 19,
+   "stop": 51,
+   "win": 32,
+   "avg": -125,
+   "reliable": true
+  },
+  "Short opening-range break|ETERNAL.NS": {
+   "n": 32,
+   "target": 31,
+   "stop": 41,
+   "win": 44,
+   "avg": 27,
+   "reliable": true
+  },
+  "Short opening-range break|GAIL.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 35,
+   "win": 42,
+   "avg": -33,
+   "reliable": true
+  },
+  "Short opening-range break|GODREJCP.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 53,
+   "win": 35,
+   "avg": -172,
+   "reliable": true
+  },
+  "Short opening-range break|GRASIM.NS": {
+   "n": 42,
+   "target": 26,
+   "stop": 55,
+   "win": 36,
+   "avg": -93,
+   "reliable": true
+  },
+  "Short opening-range break|HCLTECH.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 23,
+   "win": 52,
+   "avg": 113,
+   "reliable": true
+  },
+  "Short opening-range break|HDFCAMC.NS": {
+   "n": 35,
+   "target": 34,
+   "stop": 43,
+   "win": 46,
+   "avg": 29,
+   "reliable": true
+  },
+  "Short opening-range break|HDFCBANK.NS": {
+   "n": 32,
+   "target": 16,
+   "stop": 53,
+   "win": 41,
+   "avg": -108,
+   "reliable": true
+  },
+  "Short opening-range break|HDFCLIFE.NS": {
+   "n": 36,
+   "target": 25,
+   "stop": 56,
+   "win": 33,
+   "avg": -168,
+   "reliable": true
+  },
+  "Short opening-range break|HINDALCO.NS": {
+   "n": 35,
+   "target": 26,
+   "stop": 40,
+   "win": 54,
+   "avg": 43,
+   "reliable": true
+  },
+  "Short opening-range break|HAL.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 52,
+   "win": 39,
+   "avg": -139,
+   "reliable": true
+  },
+  "Short opening-range break|HINDUNILVR.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 51,
+   "win": 46,
+   "avg": -110,
+   "reliable": true
+  },
+  "Short opening-range break|HINDZINC.NS": {
+   "n": 35,
+   "target": 23,
+   "stop": 40,
+   "win": 43,
+   "avg": -47,
+   "reliable": true
+  },
+  "Short opening-range break|POWERINDIA.NS": {
+   "n": 32,
+   "target": 9,
+   "stop": 44,
+   "win": 41,
+   "avg": -233,
+   "reliable": true
+  },
+  "Short opening-range break|HYUNDAI.NS": {
+   "n": 35,
+   "target": 31,
+   "stop": 43,
+   "win": 43,
+   "avg": 6,
+   "reliable": true
+  },
+  "Short opening-range break|ICICIBANK.NS": {
+   "n": 36,
+   "target": 19,
+   "stop": 31,
+   "win": 53,
+   "avg": -7,
+   "reliable": true
+  },
+  "Short opening-range break|ITC.NS": {
+   "n": 35,
+   "target": 23,
+   "stop": 23,
+   "win": 66,
+   "avg": 180,
+   "reliable": true
+  },
+  "Short opening-range break|IOC.NS": {
+   "n": 28,
+   "target": 21,
+   "stop": 29,
+   "win": 43,
+   "avg": -9,
+   "reliable": true
+  },
+  "Short opening-range break|IRFC.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 22,
+   "win": 62,
+   "avg": 173,
+   "reliable": true
+  },
+  "Short opening-range break|INFY.NS": {
+   "n": 37,
+   "target": 22,
+   "stop": 24,
+   "win": 57,
+   "avg": 55,
+   "reliable": true
+  },
+  "Short opening-range break|INDIGO.NS": {
+   "n": 32,
+   "target": 25,
+   "stop": 53,
+   "win": 38,
+   "avg": -122,
+   "reliable": true
+  },
+  "Short opening-range break|JSWSTEEL.NS": {
+   "n": 37,
+   "target": 16,
+   "stop": 46,
+   "win": 30,
+   "avg": -182,
+   "reliable": true
+  },
+  "Short opening-range break|JINDALSTEL.NS": {
+   "n": 27,
+   "target": 26,
+   "stop": 44,
+   "win": 44,
+   "avg": 84,
+   "reliable": true
+  },
+  "Short opening-range break|JIOFIN.NS": {
+   "n": 38,
+   "target": 21,
+   "stop": 39,
+   "win": 47,
+   "avg": 0,
+   "reliable": true
+  },
+  "Short opening-range break|KOTAKBANK.NS": {
+   "n": 35,
+   "target": 14,
+   "stop": 57,
+   "win": 34,
+   "avg": -209,
+   "reliable": true
+  },
+  "Short opening-range break|LTM.NS": {
+   "n": 29,
+   "target": 24,
+   "stop": 34,
+   "win": 52,
+   "avg": 134,
+   "reliable": true
+  },
+  "Short opening-range break|LT.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 50,
+   "win": 44,
+   "avg": -57,
+   "reliable": true
+  },
+  "Short opening-range break|M&M.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 49,
+   "win": 31,
+   "avg": -152,
+   "reliable": true
+  },
+  "Short opening-range break|MARUTI.NS": {
+   "n": 38,
+   "target": 24,
+   "stop": 53,
+   "win": 32,
+   "avg": -175,
+   "reliable": true
+  },
+  "Short opening-range break|MAXHEALTH.NS": {
+   "n": 34,
+   "target": 9,
+   "stop": 68,
+   "win": 26,
+   "avg": -378,
+   "reliable": true
+  },
+  "Short opening-range break|MAZDOCK.NS": {
+   "n": 37,
+   "target": 32,
+   "stop": 32,
+   "win": 62,
+   "avg": 206,
+   "reliable": true
+  },
+  "Short opening-range break|MUTHOOTFIN.NS": {
+   "n": 34,
+   "target": 26,
+   "stop": 41,
+   "win": 50,
+   "avg": 42,
+   "reliable": true
+  },
+  "Short opening-range break|NTPC.NS": {
+   "n": 37,
+   "target": 30,
+   "stop": 57,
+   "win": 38,
+   "avg": -68,
+   "reliable": true
+  },
+  "Short opening-range break|NESTLEIND.NS": {
+   "n": 43,
+   "target": 26,
+   "stop": 35,
+   "win": 44,
+   "avg": -15,
+   "reliable": true
+  },
+  "Short opening-range break|ONGC.NS": {
+   "n": 36,
+   "target": 17,
+   "stop": 39,
+   "win": 36,
+   "avg": -103,
+   "reliable": true
+  },
+  "Short opening-range break|PIDILITIND.NS": {
+   "n": 37,
+   "target": 32,
+   "stop": 32,
+   "win": 51,
+   "avg": 47,
+   "reliable": true
+  },
+  "Short opening-range break|POLYCAB.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 39,
+   "win": 39,
+   "avg": -117,
+   "reliable": true
+  },
+  "Short opening-range break|PFC.NS": {
+   "n": 35,
+   "target": 31,
+   "stop": 43,
+   "win": 51,
+   "avg": 36,
+   "reliable": true
+  },
+  "Short opening-range break|POWERGRID.NS": {
+   "n": 39,
+   "target": 23,
+   "stop": 54,
+   "win": 41,
+   "avg": -109,
+   "reliable": true
+  },
+  "Short opening-range break|PNB.NS": {
+   "n": 26,
+   "target": 23,
+   "stop": 38,
+   "win": 35,
+   "avg": -142,
+   "reliable": true
+  },
+  "Short opening-range break|RELIANCE.NS": {
+   "n": 35,
+   "target": 31,
+   "stop": 37,
+   "win": 46,
+   "avg": -10,
+   "reliable": true
+  },
+  "Short opening-range break|SBILIFE.NS": {
+   "n": 30,
+   "target": 30,
+   "stop": 43,
+   "win": 50,
+   "avg": -47,
+   "reliable": true
+  },
+  "Short opening-range break|MOTHERSON.NS": {
+   "n": 32,
+   "target": 25,
+   "stop": 41,
+   "win": 53,
+   "avg": 37,
+   "reliable": true
+  },
+  "Short opening-range break|SHRIRAMFIN.NS": {
+   "n": 34,
+   "target": 29,
+   "stop": 38,
+   "win": 56,
+   "avg": 185,
+   "reliable": true
+  },
+  "Short opening-range break|ENRIN.NS": {
+   "n": 32,
+   "target": 19,
+   "stop": 22,
+   "win": 59,
+   "avg": 258,
+   "reliable": true
+  },
+  "Short opening-range break|SIEMENS.NS": {
+   "n": 31,
+   "target": 29,
+   "stop": 35,
+   "win": 42,
+   "avg": 28,
+   "reliable": true
+  },
+  "Short opening-range break|SOLARINDS.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 39,
+   "win": 35,
+   "avg": 4,
+   "reliable": true
+  },
+  "Short opening-range break|SBIN.NS": {
+   "n": 32,
+   "target": 25,
+   "stop": 47,
+   "win": 47,
+   "avg": -87,
+   "reliable": true
+  },
+  "Short opening-range break|SUNPHARMA.NS": {
+   "n": 36,
+   "target": 22,
+   "stop": 47,
+   "win": 44,
+   "avg": -61,
+   "reliable": true
+  },
+  "Short opening-range break|TVSMOTOR.NS": {
+   "n": 31,
+   "target": 26,
+   "stop": 39,
+   "win": 48,
+   "avg": 32,
+   "reliable": true
+  },
+  "Short opening-range break|TATACAP.NS": {
+   "n": 36,
+   "target": 17,
+   "stop": 44,
+   "win": 36,
+   "avg": -138,
+   "reliable": true
+  },
+  "Short opening-range break|TCS.NS": {
+   "n": 34,
+   "target": 15,
+   "stop": 21,
+   "win": 56,
+   "avg": 74,
+   "reliable": true
+  },
+  "Short opening-range break|TATACONSUM.NS": {
+   "n": 37,
+   "target": 16,
+   "stop": 49,
+   "win": 24,
+   "avg": -176,
+   "reliable": true
+  },
+  "Short opening-range break|TMCV.NS": {
+   "n": 36,
+   "target": 25,
+   "stop": 42,
+   "win": 39,
+   "avg": -43,
+   "reliable": true
+  },
+  "Short opening-range break|TMPV.NS": {
+   "n": 41,
+   "target": 29,
+   "stop": 49,
+   "win": 39,
+   "avg": -27,
+   "reliable": true
+  },
+  "Short opening-range break|TATAPOWER.NS": {
+   "n": 39,
+   "target": 21,
+   "stop": 49,
+   "win": 41,
+   "avg": -27,
+   "reliable": true
+  },
+  "Short opening-range break|TATASTEEL.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 40,
+   "win": 50,
+   "avg": 21,
+   "reliable": true
+  },
+  "Short opening-range break|TECHM.NS": {
+   "n": 27,
+   "target": 22,
+   "stop": 37,
+   "win": 48,
+   "avg": -32,
+   "reliable": true
+  },
+  "Short opening-range break|TITAN.NS": {
+   "n": 37,
+   "target": 22,
+   "stop": 38,
+   "win": 49,
+   "avg": 57,
+   "reliable": true
+  },
+  "Short opening-range break|TORNTPHARM.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 43,
+   "win": 37,
+   "avg": -112,
+   "reliable": true
+  },
+  "Short opening-range break|TRENT.NS": {
+   "n": 39,
+   "target": 33,
+   "stop": 46,
+   "win": 46,
+   "avg": -22,
+   "reliable": true
+  },
+  "Short opening-range break|ULTRACEMCO.NS": {
+   "n": 32,
+   "target": 31,
+   "stop": 50,
+   "win": 41,
+   "avg": -79,
+   "reliable": true
+  },
+  "Short opening-range break|UNIONBANK.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 45,
+   "win": 36,
+   "avg": -89,
+   "reliable": true
+  },
+  "Short opening-range break|VBL.NS": {
+   "n": 37,
+   "target": 24,
+   "stop": 57,
+   "win": 38,
+   "avg": -150,
+   "reliable": true
+  },
+  "Short opening-range break|VAML.NS": {
+   "n": 37,
+   "target": 24,
+   "stop": 43,
+   "win": 43,
+   "avg": 24,
+   "reliable": true
+  },
+  "Short opening-range break|VEDL.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 38,
+   "win": 50,
+   "avg": 40,
+   "reliable": true
+  },
+  "Short opening-range break|IDEA.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 33,
+   "win": 52,
+   "avg": 256,
+   "reliable": true
+  },
+  "Short opening-range break|WIPRO.NS": {
+   "n": 32,
+   "target": 16,
+   "stop": 22,
+   "win": 47,
+   "avg": 114,
+   "reliable": true
+  },
+  "Short opening-range break|ZYDUSLIFE.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 59,
+   "win": 38,
+   "avg": -110,
+   "reliable": true
+  },
+  "Long opening-range break|ABB.NS": {
+   "n": 32,
+   "target": 31,
+   "stop": 38,
+   "win": 41,
+   "avg": -3,
+   "reliable": true
+  },
+  "Long opening-range break|ADANIENSOL.NS": {
+   "n": 34,
+   "target": 29,
+   "stop": 47,
+   "win": 44,
+   "avg": -73,
+   "reliable": true
+  },
+  "Long opening-range break|ADANIENT.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 55,
+   "win": 36,
+   "avg": -90,
+   "reliable": true
+  },
+  "Long opening-range break|ADANIGREEN.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 39,
+   "win": 48,
+   "avg": -19,
+   "reliable": true
+  },
+  "Long opening-range break|ADANIPORTS.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 37,
+   "win": 43,
+   "avg": 82,
+   "reliable": true
+  },
+  "Long opening-range break|ADANIPOWER.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 47,
+   "win": 50,
+   "avg": 14,
+   "reliable": true
+  },
+  "Long opening-range break|AMBUJACEM.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 67,
+   "win": 30,
+   "avg": -240,
+   "reliable": true
+  },
+  "Long opening-range break|APOLLOHOSP.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 35,
+   "win": 29,
+   "avg": -146,
+   "reliable": true
+  },
+  "Long opening-range break|ASIANPAINT.NS": {
+   "n": 28,
+   "target": 18,
+   "stop": 46,
+   "win": 43,
+   "avg": -87,
+   "reliable": true
+  },
+  "Long opening-range break|DMART.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 52,
+   "win": 35,
+   "avg": -183,
+   "reliable": true
+  },
+  "Long opening-range break|AXISBANK.NS": {
+   "n": 38,
+   "target": 24,
+   "stop": 50,
+   "win": 42,
+   "avg": -87,
+   "reliable": true
+  },
+  "Long opening-range break|BSE.NS": {
+   "n": 28,
+   "target": 21,
+   "stop": 43,
+   "win": 43,
+   "avg": -45,
+   "reliable": true
+  },
+  "Long opening-range break|BAJAJ-AUTO.NS": {
+   "n": 28,
+   "target": 21,
+   "stop": 39,
+   "win": 39,
+   "avg": -37,
+   "reliable": true
+  },
+  "Long opening-range break|BAJFINANCE.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 44,
+   "win": 41,
+   "avg": -105,
+   "reliable": true
+  },
+  "Long opening-range break|BAJAJFINSV.NS": {
+   "n": 26,
+   "target": 35,
+   "stop": 58,
+   "win": 38,
+   "avg": -26,
+   "reliable": true
+  },
+  "Long opening-range break|BAJAJHLDNG.NS": {
+   "n": 33,
+   "target": 24,
+   "stop": 48,
+   "win": 36,
+   "avg": -155,
+   "reliable": true
+  },
+  "Long opening-range break|BANKBARODA.NS": {
+   "n": 35,
+   "target": 26,
+   "stop": 57,
+   "win": 34,
+   "avg": -106,
+   "reliable": true
+  },
+  "Long opening-range break|BEL.NS": {
+   "n": 30,
+   "target": 10,
+   "stop": 33,
+   "win": 27,
+   "avg": -263,
+   "reliable": true
+  },
+  "Long opening-range break|BPCL.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 48,
+   "win": 36,
+   "avg": -175,
+   "reliable": true
+  },
+  "Long opening-range break|BHARTIARTL.NS": {
+   "n": 31,
+   "target": 32,
+   "stop": 42,
+   "win": 45,
+   "avg": -49,
+   "reliable": true
+  },
+  "Long opening-range break|BOSCHLTD.NS": {
+   "n": 36,
+   "target": 25,
+   "stop": 42,
+   "win": 36,
+   "avg": -136,
+   "reliable": true
+  },
+  "Long opening-range break|BRITANNIA.NS": {
+   "n": 28,
+   "target": 7,
+   "stop": 50,
+   "win": 29,
+   "avg": -171,
+   "reliable": true
+  },
+  "Long opening-range break|CGPOWER.NS": {
+   "n": 31,
+   "target": 19,
+   "stop": 52,
+   "win": 39,
+   "avg": -212,
+   "reliable": true
+  },
+  "Long opening-range break|CANBK.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 65,
+   "win": 24,
+   "avg": -362,
+   "reliable": true
+  },
+  "Long opening-range break|CHOLAFIN.NS": {
+   "n": 32,
+   "target": 25,
+   "stop": 47,
+   "win": 34,
+   "avg": -171,
+   "reliable": true
+  },
+  "Long opening-range break|CIPLA.NS": {
+   "n": 30,
+   "target": 7,
+   "stop": 67,
+   "win": 23,
+   "avg": -346,
+   "reliable": true
+  },
+  "Long opening-range break|COALINDIA.NS": {
+   "n": 26,
+   "target": 8,
+   "stop": 46,
+   "win": 31,
+   "avg": -295,
+   "reliable": true
+  },
+  "Long opening-range break|CUMMINSIND.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 35,
+   "win": 38,
+   "avg": -81,
+   "reliable": true
+  },
+  "Long opening-range break|DLF.NS": {
+   "n": 46,
+   "target": 22,
+   "stop": 43,
+   "win": 30,
+   "avg": -183,
+   "reliable": true
+  },
+  "Long opening-range break|DIVISLAB.NS": {
+   "n": 32,
+   "target": 22,
+   "stop": 50,
+   "win": 34,
+   "avg": -100,
+   "reliable": true
+  },
+  "Long opening-range break|DRREDDY.NS": {
+   "n": 39,
+   "target": 21,
+   "stop": 54,
+   "win": 31,
+   "avg": -205,
+   "reliable": true
+  },
+  "Long opening-range break|EICHERMOT.NS": {
+   "n": 37,
+   "target": 16,
+   "stop": 59,
+   "win": 30,
+   "avg": -199,
+   "reliable": true
+  },
+  "Long opening-range break|ETERNAL.NS": {
+   "n": 36,
+   "target": 25,
+   "stop": 44,
+   "win": 36,
+   "avg": -179,
+   "reliable": true
+  },
+  "Long opening-range break|GAIL.NS": {
+   "n": 33,
+   "target": 15,
+   "stop": 52,
+   "win": 30,
+   "avg": -212,
+   "reliable": true
+  },
+  "Long opening-range break|GODREJCP.NS": {
+   "n": 29,
+   "target": 24,
+   "stop": 31,
+   "win": 45,
+   "avg": -15,
+   "reliable": true
+  },
+  "Long opening-range break|GRASIM.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 52,
+   "win": 39,
+   "avg": -101,
+   "reliable": true
+  },
+  "Long opening-range break|HCLTECH.NS": {
+   "n": 31,
+   "target": 13,
+   "stop": 55,
+   "win": 16,
+   "avg": -425,
+   "reliable": true
+  },
+  "Long opening-range break|HDFCAMC.NS": {
+   "n": 34,
+   "target": 15,
+   "stop": 41,
+   "win": 41,
+   "avg": -121,
+   "reliable": true
+  },
+  "Long opening-range break|HDFCBANK.NS": {
+   "n": 38,
+   "target": 26,
+   "stop": 50,
+   "win": 39,
+   "avg": -64,
+   "reliable": true
+  },
+  "Long opening-range break|HDFCLIFE.NS": {
+   "n": 39,
+   "target": 15,
+   "stop": 56,
+   "win": 31,
+   "avg": -184,
+   "reliable": true
+  },
+  "Long opening-range break|HINDALCO.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 44,
+   "win": 38,
+   "avg": 13,
+   "reliable": true
+  },
+  "Long opening-range break|HAL.NS": {
+   "n": 29,
+   "target": 10,
+   "stop": 41,
+   "win": 38,
+   "avg": -113,
+   "reliable": true
+  },
+  "Long opening-range break|HINDUNILVR.NS": {
+   "n": 30,
+   "target": 13,
+   "stop": 37,
+   "win": 27,
+   "avg": -163,
+   "reliable": true
+  },
+  "Long opening-range break|HINDZINC.NS": {
+   "n": 39,
+   "target": 23,
+   "stop": 46,
+   "win": 44,
+   "avg": -44,
+   "reliable": true
+  },
+  "Long opening-range break|POWERINDIA.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 58,
+   "win": 29,
+   "avg": -258,
+   "reliable": true
+  },
+  "Long opening-range break|HYUNDAI.NS": {
+   "n": 32,
+   "target": 19,
+   "stop": 53,
+   "win": 41,
+   "avg": -177,
+   "reliable": true
+  },
+  "Long opening-range break|ICICIBANK.NS": {
+   "n": 37,
+   "target": 30,
+   "stop": 49,
+   "win": 38,
+   "avg": -47,
+   "reliable": true
+  },
+  "Long opening-range break|ITC.NS": {
+   "n": 33,
+   "target": 21,
+   "stop": 48,
+   "win": 39,
+   "avg": -91,
+   "reliable": true
+  },
+  "Long opening-range break|IOC.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 30,
+   "win": 48,
+   "avg": 9,
+   "reliable": true
+  },
+  "Long opening-range break|IRFC.NS": {
+   "n": 29,
+   "target": 21,
+   "stop": 41,
+   "win": 38,
+   "avg": -8,
+   "reliable": true
+  },
+  "Long opening-range break|INFY.NS": {
+   "n": 22,
+   "target": 5,
+   "stop": 55,
+   "win": 23,
+   "avg": -396,
+   "reliable": true
+  },
+  "Long opening-range break|INDIGO.NS": {
+   "n": 33,
+   "target": 30,
+   "stop": 42,
+   "win": 42,
+   "avg": -16,
+   "reliable": true
+  },
+  "Long opening-range break|JSWSTEEL.NS": {
+   "n": 39,
+   "target": 21,
+   "stop": 59,
+   "win": 36,
+   "avg": -128,
+   "reliable": true
+  },
+  "Long opening-range break|JINDALSTEL.NS": {
+   "n": 37,
+   "target": 35,
+   "stop": 43,
+   "win": 46,
+   "avg": 22,
+   "reliable": true
+  },
+  "Long opening-range break|JIOFIN.NS": {
+   "n": 33,
+   "target": 15,
+   "stop": 61,
+   "win": 21,
+   "avg": -331,
+   "reliable": true
+  },
+  "Long opening-range break|KOTAKBANK.NS": {
+   "n": 39,
+   "target": 21,
+   "stop": 51,
+   "win": 28,
+   "avg": -146,
+   "reliable": true
+  },
+  "Long opening-range break|LTM.NS": {
+   "n": 35,
+   "target": 26,
+   "stop": 51,
+   "win": 43,
+   "avg": -163,
+   "reliable": true
+  },
+  "Long opening-range break|LT.NS": {
+   "n": 34,
+   "target": 12,
+   "stop": 56,
+   "win": 32,
+   "avg": -197,
+   "reliable": true
+  },
+  "Long opening-range break|M&M.NS": {
+   "n": 31,
+   "target": 13,
+   "stop": 39,
+   "win": 39,
+   "avg": -157,
+   "reliable": true
+  },
+  "Long opening-range break|MARUTI.NS": {
+   "n": 35,
+   "target": 17,
+   "stop": 49,
+   "win": 37,
+   "avg": -145,
+   "reliable": true
+  },
+  "Long opening-range break|MAXHEALTH.NS": {
+   "n": 34,
+   "target": 21,
+   "stop": 47,
+   "win": 35,
+   "avg": -78,
+   "reliable": true
+  },
+  "Long opening-range break|MAZDOCK.NS": {
+   "n": 29,
+   "target": 17,
+   "stop": 59,
+   "win": 31,
+   "avg": -264,
+   "reliable": true
+  },
+  "Long opening-range break|MUTHOOTFIN.NS": {
+   "n": 29,
+   "target": 10,
+   "stop": 48,
+   "win": 41,
+   "avg": -105,
+   "reliable": true
+  },
+  "Long opening-range break|NTPC.NS": {
+   "n": 37,
+   "target": 14,
+   "stop": 59,
+   "win": 30,
+   "avg": -201,
+   "reliable": true
+  },
+  "Long opening-range break|NESTLEIND.NS": {
+   "n": 32,
+   "target": 22,
+   "stop": 59,
+   "win": 38,
+   "avg": -71,
+   "reliable": true
+  },
+  "Long opening-range break|ONGC.NS": {
+   "n": 26,
+   "target": 27,
+   "stop": 42,
+   "win": 38,
+   "avg": -126,
+   "reliable": true
+  },
+  "Long opening-range break|PIDILITIND.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 64,
+   "win": 21,
+   "avg": -242,
+   "reliable": true
+  },
+  "Long opening-range break|POLYCAB.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 45,
+   "win": 33,
+   "avg": -204,
+   "reliable": true
+  },
+  "Long opening-range break|PFC.NS": {
+   "n": 35,
+   "target": 17,
+   "stop": 54,
+   "win": 29,
+   "avg": -305,
+   "reliable": true
+  },
+  "Long opening-range break|POWERGRID.NS": {
+   "n": 27,
+   "target": 22,
+   "stop": 41,
+   "win": 41,
+   "avg": -77,
+   "reliable": true
+  },
+  "Long opening-range break|PNB.NS": {
+   "n": 37,
+   "target": 32,
+   "stop": 30,
+   "win": 49,
+   "avg": 72,
+   "reliable": true
+  },
+  "Long opening-range break|RELIANCE.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 50,
+   "win": 41,
+   "avg": -135,
+   "reliable": true
+  },
+  "Long opening-range break|SBILIFE.NS": {
+   "n": 32,
+   "target": 19,
+   "stop": 50,
+   "win": 34,
+   "avg": -227,
+   "reliable": true
+  },
+  "Long opening-range break|MOTHERSON.NS": {
+   "n": 31,
+   "target": 32,
+   "stop": 32,
+   "win": 58,
+   "avg": 124,
+   "reliable": true
+  },
+  "Long opening-range break|SHRIRAMFIN.NS": {
+   "n": 28,
+   "target": 21,
+   "stop": 29,
+   "win": 43,
+   "avg": -155,
+   "reliable": true
+  },
+  "Long opening-range break|ENRIN.NS": {
+   "n": 23,
+   "target": 43,
+   "stop": 30,
+   "win": 52,
+   "avg": 259,
+   "reliable": true
+  },
+  "Long opening-range break|SIEMENS.NS": {
+   "n": 33,
+   "target": 30,
+   "stop": 42,
+   "win": 33,
+   "avg": -126,
+   "reliable": true
+  },
+  "Long opening-range break|SOLARINDS.NS": {
+   "n": 35,
+   "target": 29,
+   "stop": 51,
+   "win": 34,
+   "avg": -178,
+   "reliable": true
+  },
+  "Long opening-range break|SBIN.NS": {
+   "n": 34,
+   "target": 18,
+   "stop": 50,
+   "win": 35,
+   "avg": -200,
+   "reliable": true
+  },
+  "Long opening-range break|SUNPHARMA.NS": {
+   "n": 34,
+   "target": 9,
+   "stop": 59,
+   "win": 32,
+   "avg": -265,
+   "reliable": true
+  },
+  "Long opening-range break|TVSMOTOR.NS": {
+   "n": 33,
+   "target": 27,
+   "stop": 21,
+   "win": 48,
+   "avg": 161,
+   "reliable": true
+  },
+  "Long opening-range break|TATACAP.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 52,
+   "win": 33,
+   "avg": -188,
+   "reliable": true
+  },
+  "Long opening-range break|TCS.NS": {
+   "n": 28,
+   "target": 4,
+   "stop": 54,
+   "win": 21,
+   "avg": -391,
+   "reliable": true
+  },
+  "Long opening-range break|TATACONSUM.NS": {
+   "n": 28,
+   "target": 32,
+   "stop": 39,
+   "win": 46,
+   "avg": 40,
+   "reliable": true
+  },
+  "Long opening-range break|TMCV.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 62,
+   "win": 25,
+   "avg": -473,
+   "reliable": true
+  },
+  "Long opening-range break|TMPV.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 40,
+   "win": 30,
+   "avg": -164,
+   "reliable": true
+  },
+  "Long opening-range break|TATAPOWER.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 49,
+   "win": 43,
+   "avg": -128,
+   "reliable": true
+  },
+  "Long opening-range break|TATASTEEL.NS": {
+   "n": 38,
+   "target": 13,
+   "stop": 58,
+   "win": 29,
+   "avg": -253,
+   "reliable": true
+  },
+  "Long opening-range break|TECHM.NS": {
+   "n": 26,
+   "target": 12,
+   "stop": 38,
+   "win": 38,
+   "avg": -175,
+   "reliable": true
+  },
+  "Long opening-range break|TITAN.NS": {
+   "n": 34,
+   "target": 26,
+   "stop": 38,
+   "win": 53,
+   "avg": 38,
+   "reliable": true
+  },
+  "Long opening-range break|TORNTPHARM.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 58,
+   "win": 39,
+   "avg": -173,
+   "reliable": true
+  },
+  "Long opening-range break|TRENT.NS": {
+   "n": 34,
+   "target": 32,
+   "stop": 50,
+   "win": 47,
+   "avg": -36,
+   "reliable": true
+  },
+  "Long opening-range break|ULTRACEMCO.NS": {
+   "n": 37,
+   "target": 19,
+   "stop": 54,
+   "win": 32,
+   "avg": -174,
+   "reliable": true
+  },
+  "Long opening-range break|UNIONBANK.NS": {
+   "n": 35,
+   "target": 20,
+   "stop": 57,
+   "win": 31,
+   "avg": -241,
+   "reliable": true
+  },
+  "Long opening-range break|VBL.NS": {
+   "n": 29,
+   "target": 34,
+   "stop": 24,
+   "win": 55,
+   "avg": 189,
+   "reliable": true
+  },
+  "Long opening-range break|VAML.NS": {
+   "n": 29,
+   "target": 24,
+   "stop": 45,
+   "win": 45,
+   "avg": -103,
+   "reliable": true
+  },
+  "Long opening-range break|VEDL.NS": {
+   "n": 29,
+   "target": 10,
+   "stop": 45,
+   "win": 34,
+   "avg": -289,
+   "reliable": true
+  },
+  "Long opening-range break|IDEA.NS": {
+   "n": 33,
+   "target": 18,
+   "stop": 61,
+   "win": 27,
+   "avg": -282,
+   "reliable": true
+  },
+  "Long opening-range break|WIPRO.NS": {
+   "n": 25,
+   "target": 4,
+   "stop": 52,
+   "win": 24,
+   "avg": -423,
+   "reliable": true
+  },
+  "Long opening-range break|ZYDUSLIFE.NS": {
+   "n": 36,
+   "target": 28,
+   "stop": 53,
+   "win": 36,
+   "avg": -125,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ABB.NS": {
+   "n": 24,
+   "target": 17,
+   "stop": 50,
+   "win": 21,
+   "avg": -334,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ADANIENSOL.NS": {
+   "n": 30,
+   "target": 33,
+   "stop": 50,
+   "win": 43,
+   "avg": -48,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ADANIENT.NS": {
+   "n": 27,
+   "target": 11,
+   "stop": 59,
+   "win": 22,
+   "avg": -303,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ADANIGREEN.NS": {
+   "n": 32,
+   "target": 28,
+   "stop": 38,
+   "win": 47,
+   "avg": -8,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ADANIPORTS.NS": {
+   "n": 31,
+   "target": 23,
+   "stop": 45,
+   "win": 39,
+   "avg": 25,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ADANIPOWER.NS": {
+   "n": 24,
+   "target": 29,
+   "stop": 46,
+   "win": 38,
+   "avg": -160,
+   "reliable": true
+  },
+  "VWAP pullback (long)|AMBUJACEM.NS": {
+   "n": 27,
+   "target": 11,
+   "stop": 48,
+   "win": 30,
+   "avg": -323,
+   "reliable": true
+  },
+  "VWAP pullback (long)|APOLLOHOSP.NS": {
+   "n": 26,
+   "target": 4,
+   "stop": 38,
+   "win": 38,
+   "avg": -212,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ASIANPAINT.NS": {
+   "n": 18,
+   "target": 17,
+   "stop": 28,
+   "win": 44,
+   "avg": -14,
+   "reliable": false
+  },
+  "VWAP pullback (long)|DMART.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 47,
+   "win": 33,
+   "avg": -180,
+   "reliable": true
+  },
+  "VWAP pullback (long)|AXISBANK.NS": {
+   "n": 35,
+   "target": 26,
+   "stop": 43,
+   "win": 40,
+   "avg": -115,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BSE.NS": {
+   "n": 25,
+   "target": 4,
+   "stop": 40,
+   "win": 28,
+   "avg": -162,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BAJAJ-AUTO.NS": {
+   "n": 25,
+   "target": 24,
+   "stop": 32,
+   "win": 44,
+   "avg": -69,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BAJFINANCE.NS": {
+   "n": 20,
+   "target": 20,
+   "stop": 45,
+   "win": 45,
+   "avg": -39,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BAJAJFINSV.NS": {
+   "n": 21,
+   "target": 19,
+   "stop": 52,
+   "win": 24,
+   "avg": -313,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BAJAJHLDNG.NS": {
+   "n": 26,
+   "target": 12,
+   "stop": 58,
+   "win": 35,
+   "avg": -253,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BANKBARODA.NS": {
+   "n": 29,
+   "target": 24,
+   "stop": 48,
+   "win": 41,
+   "avg": -143,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BEL.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 57,
+   "win": 32,
+   "avg": -193,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BPCL.NS": {
+   "n": 25,
+   "target": 12,
+   "stop": 40,
+   "win": 36,
+   "avg": -187,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BHARTIARTL.NS": {
+   "n": 27,
+   "target": 30,
+   "stop": 44,
+   "win": 41,
+   "avg": -159,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BOSCHLTD.NS": {
+   "n": 30,
+   "target": 23,
+   "stop": 37,
+   "win": 37,
+   "avg": -114,
+   "reliable": true
+  },
+  "VWAP pullback (long)|BRITANNIA.NS": {
+   "n": 23,
+   "target": 26,
+   "stop": 48,
+   "win": 30,
+   "avg": -167,
+   "reliable": true
+  },
+  "VWAP pullback (long)|CGPOWER.NS": {
+   "n": 24,
+   "target": 17,
+   "stop": 33,
+   "win": 38,
+   "avg": -154,
+   "reliable": true
+  },
+  "VWAP pullback (long)|CANBK.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 59,
+   "win": 19,
+   "avg": -304,
+   "reliable": true
+  },
+  "VWAP pullback (long)|CHOLAFIN.NS": {
+   "n": 22,
+   "target": 18,
+   "stop": 36,
+   "win": 32,
+   "avg": -129,
+   "reliable": true
+  },
+  "VWAP pullback (long)|CIPLA.NS": {
+   "n": 23,
+   "target": 9,
+   "stop": 61,
+   "win": 22,
+   "avg": -447,
+   "reliable": true
+  },
+  "VWAP pullback (long)|COALINDIA.NS": {
+   "n": 27,
+   "target": 11,
+   "stop": 30,
+   "win": 33,
+   "avg": -205,
+   "reliable": true
+  },
+  "VWAP pullback (long)|CUMMINSIND.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 48,
+   "win": 48,
+   "avg": -88,
+   "reliable": true
+  },
+  "VWAP pullback (long)|DLF.NS": {
+   "n": 30,
+   "target": 13,
+   "stop": 37,
+   "win": 40,
+   "avg": -137,
+   "reliable": true
+  },
+  "VWAP pullback (long)|DIVISLAB.NS": {
+   "n": 30,
+   "target": 20,
+   "stop": 53,
+   "win": 30,
+   "avg": -213,
+   "reliable": true
+  },
+  "VWAP pullback (long)|DRREDDY.NS": {
+   "n": 37,
+   "target": 24,
+   "stop": 43,
+   "win": 35,
+   "avg": -98,
+   "reliable": true
+  },
+  "VWAP pullback (long)|EICHERMOT.NS": {
+   "n": 28,
+   "target": 18,
+   "stop": 36,
+   "win": 43,
+   "avg": -118,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ETERNAL.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 29,
+   "win": 50,
+   "avg": 11,
+   "reliable": true
+  },
+  "VWAP pullback (long)|GAIL.NS": {
+   "n": 29,
+   "target": 3,
+   "stop": 62,
+   "win": 10,
+   "avg": -363,
+   "reliable": true
+  },
+  "VWAP pullback (long)|GODREJCP.NS": {
+   "n": 21,
+   "target": 19,
+   "stop": 38,
+   "win": 38,
+   "avg": -128,
+   "reliable": true
+  },
+  "VWAP pullback (long)|GRASIM.NS": {
+   "n": 25,
+   "target": 12,
+   "stop": 52,
+   "win": 28,
+   "avg": -180,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HCLTECH.NS": {
+   "n": 24,
+   "target": 12,
+   "stop": 54,
+   "win": 25,
+   "avg": -432,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HDFCAMC.NS": {
+   "n": 28,
+   "target": 21,
+   "stop": 36,
+   "win": 43,
+   "avg": -9,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HDFCBANK.NS": {
+   "n": 29,
+   "target": 21,
+   "stop": 45,
+   "win": 45,
+   "avg": -60,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HDFCLIFE.NS": {
+   "n": 26,
+   "target": 12,
+   "stop": 54,
+   "win": 27,
+   "avg": -205,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HINDALCO.NS": {
+   "n": 25,
+   "target": 8,
+   "stop": 56,
+   "win": 28,
+   "avg": -210,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HAL.NS": {
+   "n": 27,
+   "target": 11,
+   "stop": 44,
+   "win": 33,
+   "avg": -182,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HINDUNILVR.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 24,
+   "win": 32,
+   "avg": -98,
+   "reliable": true
+  },
+  "VWAP pullback (long)|HINDZINC.NS": {
+   "n": 24,
+   "target": 17,
+   "stop": 42,
+   "win": 33,
+   "avg": -224,
+   "reliable": true
+  },
+  "VWAP pullback (long)|POWERINDIA.NS": {
+   "n": 16,
+   "target": 12,
+   "stop": 44,
+   "win": 50,
+   "avg": -161,
+   "reliable": false
+  },
+  "VWAP pullback (long)|HYUNDAI.NS": {
+   "n": 29,
+   "target": 17,
+   "stop": 48,
+   "win": 31,
+   "avg": -188,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ICICIBANK.NS": {
+   "n": 31,
+   "target": 35,
+   "stop": 45,
+   "win": 45,
+   "avg": 52,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ITC.NS": {
+   "n": 26,
+   "target": 23,
+   "stop": 38,
+   "win": 46,
+   "avg": 134,
+   "reliable": true
+  },
+  "VWAP pullback (long)|IOC.NS": {
+   "n": 18,
+   "target": 17,
+   "stop": 28,
+   "win": 44,
+   "avg": -136,
+   "reliable": false
+  },
+  "VWAP pullback (long)|IRFC.NS": {
+   "n": 20,
+   "target": 10,
+   "stop": 45,
+   "win": 35,
+   "avg": -100,
+   "reliable": true
+  },
+  "VWAP pullback (long)|INFY.NS": {
+   "n": 19,
+   "target": 5,
+   "stop": 58,
+   "win": 32,
+   "avg": -322,
+   "reliable": false
+  },
+  "VWAP pullback (long)|INDIGO.NS": {
+   "n": 27,
+   "target": 15,
+   "stop": 56,
+   "win": 30,
+   "avg": -241,
+   "reliable": true
+  },
+  "VWAP pullback (long)|JSWSTEEL.NS": {
+   "n": 28,
+   "target": 29,
+   "stop": 43,
+   "win": 43,
+   "avg": -62,
+   "reliable": true
+  },
+  "VWAP pullback (long)|JINDALSTEL.NS": {
+   "n": 29,
+   "target": 14,
+   "stop": 52,
+   "win": 34,
+   "avg": -271,
+   "reliable": true
+  },
+  "VWAP pullback (long)|JIOFIN.NS": {
+   "n": 28,
+   "target": 11,
+   "stop": 54,
+   "win": 21,
+   "avg": -380,
+   "reliable": true
+  },
+  "VWAP pullback (long)|KOTAKBANK.NS": {
+   "n": 33,
+   "target": 27,
+   "stop": 52,
+   "win": 30,
+   "avg": -158,
+   "reliable": true
+  },
+  "VWAP pullback (long)|LTM.NS": {
+   "n": 23,
+   "target": 26,
+   "stop": 52,
+   "win": 35,
+   "avg": -112,
+   "reliable": true
+  },
+  "VWAP pullback (long)|LT.NS": {
+   "n": 29,
+   "target": 17,
+   "stop": 45,
+   "win": 41,
+   "avg": -124,
+   "reliable": true
+  },
+  "VWAP pullback (long)|M&M.NS": {
+   "n": 22,
+   "target": 27,
+   "stop": 45,
+   "win": 41,
+   "avg": -107,
+   "reliable": true
+  },
+  "VWAP pullback (long)|MARUTI.NS": {
+   "n": 32,
+   "target": 19,
+   "stop": 53,
+   "win": 38,
+   "avg": -127,
+   "reliable": true
+  },
+  "VWAP pullback (long)|MAXHEALTH.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 43,
+   "win": 43,
+   "avg": -88,
+   "reliable": true
+  },
+  "VWAP pullback (long)|MAZDOCK.NS": {
+   "n": 24,
+   "target": 25,
+   "stop": 54,
+   "win": 33,
+   "avg": -230,
+   "reliable": true
+  },
+  "VWAP pullback (long)|MUTHOOTFIN.NS": {
+   "n": 25,
+   "target": 8,
+   "stop": 56,
+   "win": 20,
+   "avg": -238,
+   "reliable": true
+  },
+  "VWAP pullback (long)|NTPC.NS": {
+   "n": 22,
+   "target": 14,
+   "stop": 50,
+   "win": 18,
+   "avg": -268,
+   "reliable": true
+  },
+  "VWAP pullback (long)|NESTLEIND.NS": {
+   "n": 23,
+   "target": 22,
+   "stop": 48,
+   "win": 43,
+   "avg": -150,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ONGC.NS": {
+   "n": 24,
+   "target": 12,
+   "stop": 54,
+   "win": 33,
+   "avg": -194,
+   "reliable": true
+  },
+  "VWAP pullback (long)|PIDILITIND.NS": {
+   "n": 19,
+   "target": 5,
+   "stop": 74,
+   "win": 21,
+   "avg": -383,
+   "reliable": false
+  },
+  "VWAP pullback (long)|POLYCAB.NS": {
+   "n": 20,
+   "target": 10,
+   "stop": 55,
+   "win": 30,
+   "avg": -310,
+   "reliable": true
+  },
+  "VWAP pullback (long)|PFC.NS": {
+   "n": 28,
+   "target": 7,
+   "stop": 36,
+   "win": 25,
+   "avg": -315,
+   "reliable": true
+  },
+  "VWAP pullback (long)|POWERGRID.NS": {
+   "n": 20,
+   "target": 15,
+   "stop": 40,
+   "win": 35,
+   "avg": -200,
+   "reliable": true
+  },
+  "VWAP pullback (long)|PNB.NS": {
+   "n": 32,
+   "target": 34,
+   "stop": 41,
+   "win": 44,
+   "avg": -73,
+   "reliable": true
+  },
+  "VWAP pullback (long)|RELIANCE.NS": {
+   "n": 24,
+   "target": 12,
+   "stop": 50,
+   "win": 21,
+   "avg": -210,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SBILIFE.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 44,
+   "win": 32,
+   "avg": -109,
+   "reliable": true
+  },
+  "VWAP pullback (long)|MOTHERSON.NS": {
+   "n": 23,
+   "target": 26,
+   "stop": 30,
+   "win": 43,
+   "avg": 96,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SHRIRAMFIN.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 38,
+   "win": 38,
+   "avg": -130,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ENRIN.NS": {
+   "n": 20,
+   "target": 20,
+   "stop": 50,
+   "win": 25,
+   "avg": -144,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SIEMENS.NS": {
+   "n": 24,
+   "target": 21,
+   "stop": 46,
+   "win": 38,
+   "avg": -148,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SOLARINDS.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 36,
+   "win": 36,
+   "avg": -173,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SBIN.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 46,
+   "win": 43,
+   "avg": -165,
+   "reliable": true
+  },
+  "VWAP pullback (long)|SUNPHARMA.NS": {
+   "n": 28,
+   "target": 14,
+   "stop": 54,
+   "win": 29,
+   "avg": -311,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TVSMOTOR.NS": {
+   "n": 25,
+   "target": 24,
+   "stop": 28,
+   "win": 36,
+   "avg": -136,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TATACAP.NS": {
+   "n": 24,
+   "target": 12,
+   "stop": 46,
+   "win": 50,
+   "avg": -112,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TCS.NS": {
+   "n": 19,
+   "target": 5,
+   "stop": 58,
+   "win": 26,
+   "avg": -486,
+   "reliable": false
+  },
+  "VWAP pullback (long)|TATACONSUM.NS": {
+   "n": 16,
+   "target": 6,
+   "stop": 25,
+   "win": 50,
+   "avg": -68,
+   "reliable": false
+  },
+  "VWAP pullback (long)|TMCV.NS": {
+   "n": 19,
+   "target": 21,
+   "stop": 58,
+   "win": 37,
+   "avg": -273,
+   "reliable": false
+  },
+  "VWAP pullback (long)|TMPV.NS": {
+   "n": 20,
+   "target": 20,
+   "stop": 45,
+   "win": 30,
+   "avg": -44,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TATAPOWER.NS": {
+   "n": 26,
+   "target": 23,
+   "stop": 31,
+   "win": 50,
+   "avg": -46,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TATASTEEL.NS": {
+   "n": 25,
+   "target": 24,
+   "stop": 52,
+   "win": 40,
+   "avg": -119,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TECHM.NS": {
+   "n": 22,
+   "target": 14,
+   "stop": 64,
+   "win": 23,
+   "avg": -345,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TITAN.NS": {
+   "n": 31,
+   "target": 29,
+   "stop": 42,
+   "win": 45,
+   "avg": 16,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TORNTPHARM.NS": {
+   "n": 25,
+   "target": 16,
+   "stop": 64,
+   "win": 20,
+   "avg": -310,
+   "reliable": true
+  },
+  "VWAP pullback (long)|TRENT.NS": {
+   "n": 27,
+   "target": 22,
+   "stop": 44,
+   "win": 37,
+   "avg": -90,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ULTRACEMCO.NS": {
+   "n": 32,
+   "target": 9,
+   "stop": 62,
+   "win": 34,
+   "avg": -199,
+   "reliable": true
+  },
+  "VWAP pullback (long)|UNIONBANK.NS": {
+   "n": 26,
+   "target": 12,
+   "stop": 46,
+   "win": 27,
+   "avg": -240,
+   "reliable": true
+  },
+  "VWAP pullback (long)|VBL.NS": {
+   "n": 29,
+   "target": 10,
+   "stop": 41,
+   "win": 34,
+   "avg": -169,
+   "reliable": true
+  },
+  "VWAP pullback (long)|VAML.NS": {
+   "n": 27,
+   "target": 41,
+   "stop": 33,
+   "win": 52,
+   "avg": 141,
+   "reliable": true
+  },
+  "VWAP pullback (long)|VEDL.NS": {
+   "n": 21,
+   "target": 24,
+   "stop": 43,
+   "win": 43,
+   "avg": -158,
+   "reliable": true
+  },
+  "VWAP pullback (long)|IDEA.NS": {
+   "n": 23,
+   "target": 13,
+   "stop": 26,
+   "win": 35,
+   "avg": -252,
+   "reliable": true
+  },
+  "VWAP pullback (long)|WIPRO.NS": {
+   "n": 20,
+   "target": 5,
+   "stop": 40,
+   "win": 35,
+   "avg": -174,
+   "reliable": true
+  },
+  "VWAP pullback (long)|ZYDUSLIFE.NS": {
+   "n": 29,
+   "target": 31,
+   "stop": 55,
+   "win": 34,
+   "avg": -100,
+   "reliable": true
+  },
+  "Gap and go (with gap)|ABB.NS": {
+   "n": 9,
+   "target": 11,
+   "stop": 44,
+   "win": 22,
+   "avg": -381,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ADANIENSOL.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 33,
+   "win": 44,
+   "avg": -420,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ADANIENT.NS": {
+   "n": 13,
+   "target": 23,
+   "stop": 31,
+   "win": 38,
+   "avg": -167,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ADANIGREEN.NS": {
+   "n": 5,
+   "target": 40,
+   "stop": 0,
+   "win": 60,
+   "avg": 876,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ADANIPORTS.NS": {
+   "n": 5,
+   "target": 60,
+   "stop": 0,
+   "win": 60,
+   "avg": 992,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ADANIPOWER.NS": {
+   "n": 8,
+   "target": 25,
+   "stop": 25,
+   "win": 75,
+   "avg": 259,
+   "reliable": false
+  },
+  "Gap and go (with gap)|AMBUJACEM.NS": {
+   "n": 9,
+   "target": 11,
+   "stop": 44,
+   "win": 33,
+   "avg": -528,
+   "reliable": false
+  },
+  "Gap and go (with gap)|APOLLOHOSP.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 67,
+   "avg": 294,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ASIANPAINT.NS": {
+   "n": 13,
+   "target": 0,
+   "stop": 38,
+   "win": 23,
+   "avg": -558,
+   "reliable": false
+  },
+  "Gap and go (with gap)|DMART.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 25,
+   "avg": -456,
+   "reliable": false
+  },
+  "Gap and go (with gap)|AXISBANK.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 33,
+   "win": 50,
+   "avg": 66,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BSE.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 40,
+   "avg": -193,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BAJAJ-AUTO.NS": {
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 36,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BAJFINANCE.NS": {
+   "n": 12,
+   "target": 0,
+   "stop": 25,
+   "win": 33,
+   "avg": -517,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BAJAJFINSV.NS": {
+   "n": 8,
+   "target": 12,
+   "stop": 38,
+   "win": 25,
+   "avg": -200,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BAJAJHLDNG.NS": {
+   "n": 8,
+   "target": 12,
+   "stop": 0,
+   "win": 75,
+   "avg": 486,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BANKBARODA.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 60,
+   "avg": 98,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BEL.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 12,
+   "win": 50,
+   "avg": -49,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BPCL.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 29,
+   "avg": -582,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BHARTIARTL.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 40,
+   "avg": -200,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BOSCHLTD.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 0,
+   "win": 50,
+   "avg": 312,
+   "reliable": false
+  },
+  "Gap and go (with gap)|BRITANNIA.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 12,
+   "win": 38,
+   "avg": -230,
+   "reliable": false
+  },
+  "Gap and go (with gap)|CGPOWER.NS": {
+   "n": 11,
+   "target": 18,
+   "stop": 0,
+   "win": 82,
+   "avg": 714,
+   "reliable": false
+  },
+  "Gap and go (with gap)|CANBK.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 100,
+   "avg": 1006,
+   "reliable": false
+  },
+  "Gap and go (with gap)|CHOLAFIN.NS": {
+   "n": 11,
+   "target": 0,
+   "stop": 18,
+   "win": 27,
+   "avg": -326,
+   "reliable": false
+  },
+  "Gap and go (with gap)|CIPLA.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 50,
+   "win": 50,
+   "avg": -530,
+   "reliable": false
+  },
+  "Gap and go (with gap)|COALINDIA.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 0,
+   "win": 50,
+   "avg": 321,
+   "reliable": false
+  },
+  "Gap and go (with gap)|CUMMINSIND.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 38,
+   "win": 12,
+   "avg": -567,
+   "reliable": false
+  },
+  "Gap and go (with gap)|DLF.NS": {
+   "n": 10,
+   "target": 10,
+   "stop": 20,
+   "win": 50,
+   "avg": -74,
+   "reliable": false
+  },
+  "Gap and go (with gap)|DIVISLAB.NS": {
+   "n": 1,
+   "target": 0,
+   "stop": 0,
+   "win": 0,
+   "avg": -308,
+   "reliable": false
+  },
+  "Gap and go (with gap)|DRREDDY.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 50,
+   "avg": -134,
+   "reliable": false
+  },
+  "Gap and go (with gap)|EICHERMOT.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 75,
+   "win": 25,
+   "avg": -829,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ETERNAL.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 67,
+   "win": 0,
+   "avg": -1126,
+   "reliable": false
+  },
+  "Gap and go (with gap)|GAIL.NS": {
+   "n": 3,
+   "target": 33,
+   "stop": 33,
+   "win": 33,
+   "avg": 52,
+   "reliable": false
+  },
+  "Gap and go (with gap)|GODREJCP.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 20,
+   "avg": -467,
+   "reliable": false
+  },
+  "Gap and go (with gap)|GRASIM.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 25,
+   "win": 50,
+   "avg": -88,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HCLTECH.NS": {
+   "n": 8,
+   "target": 12,
+   "stop": 25,
+   "win": 12,
+   "avg": -753,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HDFCAMC.NS": {
+   "n": 11,
+   "target": 9,
+   "stop": 36,
+   "win": 55,
+   "avg": -139,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HDFCBANK.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 33,
+   "win": 50,
+   "avg": -372,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HDFCLIFE.NS": {
+   "n": 11,
+   "target": 0,
+   "stop": 9,
+   "win": 55,
+   "avg": 57,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HINDALCO.NS": {
+   "n": 10,
+   "target": 0,
+   "stop": 10,
+   "win": 50,
+   "avg": -76,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HAL.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 20,
+   "avg": -448,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HINDUNILVR.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 0,
+   "win": 62,
+   "avg": 19,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HINDZINC.NS": {
+   "n": 15,
+   "target": 7,
+   "stop": 27,
+   "win": 47,
+   "avg": -274,
+   "reliable": false
+  },
+  "Gap and go (with gap)|POWERINDIA.NS": {
+   "n": 18,
+   "target": 0,
+   "stop": 28,
+   "win": 50,
+   "avg": -181,
+   "reliable": false
+  },
+  "Gap and go (with gap)|HYUNDAI.NS": {
+   "n": 10,
+   "target": 10,
+   "stop": 20,
+   "win": 50,
+   "avg": -272,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ICICIBANK.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 40,
+   "win": 60,
+   "avg": 476,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ITC.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 20,
+   "win": 80,
+   "avg": 619,
+   "reliable": false
+  },
+  "Gap and go (with gap)|IOC.NS": {
+   "n": 8,
+   "target": 0,
+   "stop": 0,
+   "win": 38,
+   "avg": -71,
+   "reliable": false
+  },
+  "Gap and go (with gap)|IRFC.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 40,
+   "avg": 297,
+   "reliable": false
+  },
+  "Gap and go (with gap)|INFY.NS": {
+   "n": 10,
+   "target": 10,
+   "stop": 0,
+   "win": 60,
+   "avg": 335,
+   "reliable": false
+  },
+  "Gap and go (with gap)|INDIGO.NS": {
+   "n": 7,
+   "target": 29,
+   "stop": 29,
+   "win": 43,
+   "avg": 144,
+   "reliable": false
+  },
+  "Gap and go (with gap)|JSWSTEEL.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 40,
+   "avg": 75,
+   "reliable": false
+  },
+  "Gap and go (with gap)|JINDALSTEL.NS": {
+   "n": 9,
+   "target": 22,
+   "stop": 11,
+   "win": 56,
+   "avg": 302,
+   "reliable": false
+  },
+  "Gap and go (with gap)|JIOFIN.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 43,
+   "win": 43,
+   "avg": -245,
+   "reliable": false
+  },
+  "Gap and go (with gap)|KOTAKBANK.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 20,
+   "win": 0,
+   "avg": -677,
+   "reliable": false
+  },
+  "Gap and go (with gap)|LTM.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 50,
+   "win": 50,
+   "avg": -190,
+   "reliable": false
+  },
+  "Gap and go (with gap)|LT.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 0,
+   "avg": -662,
+   "reliable": false
+  },
+  "Gap and go (with gap)|M&M.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 11,
+   "win": 11,
+   "avg": -480,
+   "reliable": false
+  },
+  "Gap and go (with gap)|MARUTI.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 17,
+   "win": 33,
+   "avg": 40,
+   "reliable": false
+  },
+  "Gap and go (with gap)|MAXHEALTH.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 33,
+   "win": 67,
+   "avg": 163,
+   "reliable": false
+  },
+  "Gap and go (with gap)|MAZDOCK.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 0,
+   "win": 29,
+   "avg": -266,
+   "reliable": false
+  },
+  "Gap and go (with gap)|MUTHOOTFIN.NS": {
+   "n": 12,
+   "target": 17,
+   "stop": 17,
+   "win": 50,
+   "avg": 2,
+   "reliable": false
+  },
+  "Gap and go (with gap)|NTPC.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 25,
+   "win": 25,
+   "avg": -325,
+   "reliable": false
+  },
+  "Gap and go (with gap)|NESTLEIND.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 29,
+   "avg": -152,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ONGC.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 0,
+   "win": 67,
+   "avg": 328,
+   "reliable": false
+  },
+  "Gap and go (with gap)|PIDILITIND.NS": {
+   "n": 10,
+   "target": 0,
+   "stop": 30,
+   "win": 20,
+   "avg": -412,
+   "reliable": false
+  },
+  "Gap and go (with gap)|POLYCAB.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 33,
+   "win": 33,
+   "avg": -191,
+   "reliable": false
+  },
+  "Gap and go (with gap)|PFC.NS": {
+   "n": 5,
+   "target": 0,
+   "stop": 0,
+   "win": 40,
+   "avg": -217,
+   "reliable": false
+  },
+  "Gap and go (with gap)|POWERGRID.NS": {
+   "n": 3,
+   "target": 33,
+   "stop": 0,
+   "win": 67,
+   "avg": 322,
+   "reliable": false
+  },
+  "Gap and go (with gap)|PNB.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 17,
+   "win": 50,
+   "avg": 364,
+   "reliable": false
+  },
+  "Gap and go (with gap)|RELIANCE.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 25,
+   "win": 50,
+   "avg": 189,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SBILIFE.NS": {
+   "n": 6,
+   "target": 0,
+   "stop": 0,
+   "win": 67,
+   "avg": 18,
+   "reliable": false
+  },
+  "Gap and go (with gap)|MOTHERSON.NS": {
+   "n": 8,
+   "target": 12,
+   "stop": 25,
+   "win": 50,
+   "avg": 17,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SHRIRAMFIN.NS": {
+   "n": 13,
+   "target": 15,
+   "stop": 31,
+   "win": 46,
+   "avg": -33,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ENRIN.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 14,
+   "win": 57,
+   "avg": -1,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SIEMENS.NS": {
+   "n": 12,
+   "target": 8,
+   "stop": 33,
+   "win": 50,
+   "avg": 213,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SOLARINDS.NS": {
+   "n": 9,
+   "target": 11,
+   "stop": 11,
+   "win": 56,
+   "avg": 124,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SBIN.NS": {
+   "n": 8,
+   "target": 12,
+   "stop": 12,
+   "win": 62,
+   "avg": -8,
+   "reliable": false
+  },
+  "Gap and go (with gap)|SUNPHARMA.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 25,
+   "win": 50,
+   "avg": 239,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TVSMOTOR.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 50,
+   "win": 25,
+   "avg": -756,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TATACAP.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 14,
+   "win": 29,
+   "avg": -489,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TCS.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 67,
+   "win": 0,
+   "avg": -1140,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TATACONSUM.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 0,
+   "win": 33,
+   "avg": 330,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TMCV.NS": {
+   "n": 3,
+   "target": 0,
+   "stop": 33,
+   "win": 67,
+   "avg": 378,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TMPV.NS": {
+   "n": 10,
+   "target": 10,
+   "stop": 10,
+   "win": 40,
+   "avg": -220,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TATAPOWER.NS": {
+   "n": 6,
+   "target": 50,
+   "stop": 17,
+   "win": 67,
+   "avg": 699,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TATASTEEL.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 0,
+   "win": 80,
+   "avg": 495,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TECHM.NS": {
+   "n": 12,
+   "target": 8,
+   "stop": 8,
+   "win": 42,
+   "avg": -353,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TITAN.NS": {
+   "n": 5,
+   "target": 20,
+   "stop": 40,
+   "win": 40,
+   "avg": 113,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TORNTPHARM.NS": {
+   "n": 2,
+   "target": 0,
+   "stop": 0,
+   "win": 50,
+   "avg": -7,
+   "reliable": false
+  },
+  "Gap and go (with gap)|TRENT.NS": {
+   "n": 4,
+   "target": 0,
+   "stop": 100,
+   "win": 0,
+   "avg": -1489,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ULTRACEMCO.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 22,
+   "win": 33,
+   "avg": -349,
+   "reliable": false
+  },
+  "Gap and go (with gap)|UNIONBANK.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 14,
+   "avg": -255,
+   "reliable": false
+  },
+  "Gap and go (with gap)|VBL.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 29,
+   "win": 43,
+   "avg": -428,
+   "reliable": false
+  },
+  "Gap and go (with gap)|VAML.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 14,
+   "win": 57,
+   "avg": 93,
+   "reliable": false
+  },
+  "Gap and go (with gap)|VEDL.NS": {
+   "n": 9,
+   "target": 0,
+   "stop": 33,
+   "win": 44,
+   "avg": -177,
+   "reliable": false
+  },
+  "Gap and go (with gap)|IDEA.NS": {
+   "n": 4,
+   "target": 25,
+   "stop": 0,
+   "win": 25,
+   "avg": 61,
+   "reliable": false
+  },
+  "Gap and go (with gap)|WIPRO.NS": {
+   "n": 7,
+   "target": 0,
+   "stop": 43,
+   "win": 14,
+   "avg": -841,
+   "reliable": false
+  },
+  "Gap and go (with gap)|ZYDUSLIFE.NS": {
+   "n": 6,
+   "target": 17,
+   "stop": 67,
+   "win": 17,
+   "avg": -580,
+   "reliable": false
+  }
+ }
+}

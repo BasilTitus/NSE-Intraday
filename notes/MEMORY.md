@@ -1,0 +1,9 @@
+- [First live day results](first-live-day-plan.md) — 2026-11-17: all tested intraday setups lose after Groww charges; scripts + cache in project
+- [Groww connector](groww-connector.md) — read real balance, fills and charges via the Groww MCP (connected 11-23)
+- [Pressure check rule](pressure-check-rule.md) — always compare buy vs sell pressure when suggesting a call
+- [Market-trend comparison](market-trend-rule.md) — show Nifty direction vs the trade on every call; not a filter (user reverted 11-25)
+- [Stop placement note](stop-placement-note.md) — flag stops sitting on obvious spike levels; info only, not a rule
+- [Trading web app](trading-web-app.md) — app/server.py: scan, monitor + ntfy alerts, journal; don't double-log its trades
+- [Order type trigger note](order-type-trigger-note.md) — spell out LIMIT vs SL trigger direction when user modifies exits (11-27 PFC)
+- [Early-exit reminder](early-exit-reminder.md) — remind that early exit is an option at support/resistance on shrinking volume; info only
+- [Ruthless answers](ruthless-answers.md) — lead with one number-backed decision (HOLD/EXIT/SKIP/TAKE) during trades

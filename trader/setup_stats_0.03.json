@@ -1,0 +1,94 @@
+{
+ "slippage_pct": 0.03,
+ "capital": 19800,
+ "sessions": [
+  "2026-08-20",
+  "2026-11-16"
+ ],
+ "stats": {
+  "Short opening-range break|net1.5": {
+   "trades": 1806,
+   "avg_net": -50.5,
+   "half1": -398,
+   "half2": 1567
+  },
+  "Short opening-range break|hold": {
+   "trades": 1806,
+   "avg_net": -5.3,
+   "half1": -82,
+   "half2": 1818
+  },
+  "VWAP pullback (long)|net1.5": {
+   "trades": 1371,
+   "avg_net": -151.1,
+   "half1": -9187,
+   "half2": -3789
+  },
+  "VWAP pullback (long)|hold": {
+   "trades": 1371,
+   "avg_net": -131.9,
+   "half1": -8308,
+   "half2": -4340
+  },
+  "VWAP rejection (short)|net1.5": {
+   "trades": 1584,
+   "avg_net": -81.4,
+   "half1": 1120,
+   "half2": -945
+  },
+  "VWAP rejection (short)|hold": {
+   "trades": 1584,
+   "avg_net": -51.1,
+   "half1": 1974,
+   "half2": 2055
+  },
+  "Gap fade (toward fill)|net1.5": {
+   "trades": 301,
+   "avg_net": -20.1,
+   "half1": -3532,
+   "half2": 8956
+  },
+  "Gap fade (toward fill)|hold": {
+   "trades": 301,
+   "avg_net": -30.7,
+   "half1": -4625,
+   "half2": 8369
+  },
+  "Gap and go (with gap)|net1.5": {
+   "trades": 367,
+   "avg_net": -86.8,
+   "half1": -3538,
+   "half2": -5268
+  },
+  "Gap and go (with gap)|hold": {
+   "trades": 367,
+   "avg_net": -111.3,
+   "half1": -3885,
+   "half2": -8720
+  },
+  "Dip buy in daily uptrend|net1.5": {
+   "trades": 268,
+   "avg_net": -193.9,
+   "half1": -864,
+   "half2": -1611
+  },
+  "Dip buy in daily uptrend|hold": {
+   "trades": 268,
+   "avg_net": -235.2,
+   "half1": -1682,
+   "half2": -5135
+  },
+  "Rally short in downtrend|net1.5": {
+   "trades": 462,
+   "avg_net": -118.5,
+   "half1": -2314,
+   "half2": -649
+  },
+  "Rally short in downtrend|hold": {
+   "trades": 462,
+   "avg_net": -132.9,
+   "half1": -2314,
+   "half2": 542
+  }
+ }
+}

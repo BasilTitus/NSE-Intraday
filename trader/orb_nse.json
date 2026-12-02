@@ -1,0 +1,638 @@
+{
+ "as_of": "2026-11-17T09:54+05:30",
+ "rows": [
+  {
+   "symbol": "HDFCBANK.NS",
+   "last": 812.9500122070312,
+   "or_high": 816.2,
+   "or_low": 811.0,
+   "or_width_pct": 0.64,
+   "history": {
+    "signals": 38,
+    "target": 2,
+    "stop": 18,
+    "neither": 18,
+    "avg_net_rs": -21.4
+   },
+   "status": "waiting: no 5-min close above 816.20 yet (last 812.95, 0.40% away)"
+  },
+  {
+   "symbol": "RELIANCE.NS",
+   "last": 1339.4000244140625,
+   "or_high": 1343.6,
+   "or_low": 1337.7,
+   "or_width_pct": 0.44,
+   "history": {
+    "signals": 31,
+    "target": 6,
+    "stop": 15,
+    "neither": 10,
+    "avg_net_rs": -19.1
+   },
+   "status": "waiting: no 5-min close above 1343.60 yet (last 1339.40, 0.31% away)"
+  },
+  {
+   "symbol": "SBIN.NS",
+   "last": 1105.5,
+   "or_high": 1101.4,
+   "or_low": 1092.0,
+   "or_width_pct": 0.85,
+   "history": {
+    "signals": 33,
+    "target": 1,
+    "stop": 18,
+    "neither": 14,
+    "avg_net_rs": -42.8
+   },
+   "status": "triggered 09:45 close 1105.70",
+   "plan": {
+    "qty": 9,
+    "entry": 1105.7,
+    "stop": 1096.7,
+    "target": 1126.7,
+    "position": 9951.0,
+    "net_loss": 107.45,
+    "net_profit": 161.22,
+    "charges_at_stop": 26.45,
+    "stop_pct": 0.81,
+    "target_pct": 1.9,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 1107.0,
+   "low_since": 1103.050048828125
+  },
+  {
+   "symbol": "BAJFINANCE.NS",
+   "last": 1111.8499755859375,
+   "or_high": 1119.15,
+   "or_low": 1109.65,
+   "or_width_pct": 0.85,
+   "history": {
+    "signals": 33,
+    "target": 6,
+    "stop": 15,
+    "neither": 12,
+    "avg_net_rs": -18.6
+   },
+   "status": "waiting: no 5-min close above 1119.15 yet (last 1111.85, 0.66% away)"
+  },
+  {
+   "symbol": "ETERNAL.NS",
+   "last": 373.04998779296875,
+   "or_high": 371.95,
+   "or_low": 369.55,
+   "or_width_pct": 0.65,
+   "history": {
+    "signals": 36,
+    "target": 7,
+    "stop": 16,
+    "neither": 13,
+    "avg_net_rs": -22.7
+   },
+   "status": "triggered 09:40 close 372.10",
+   "plan": {
+    "qty": 26,
+    "entry": 372.1,
+    "stop": 370.75,
+    "target": 376.65,
+    "position": 9675.0,
+    "net_loss": 60.93,
+    "net_profit": 92.29,
+    "charges_at_stop": 25.83,
+    "stop_pct": 0.36,
+    "target_pct": 1.22,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 372.5,
+   "low_since": 371.70001220703125
+  },
+  {
+   "symbol": "AXISBANK.NS",
+   "last": 1357.5999755859375,
+   "or_high": 1356.6,
+   "or_low": 1345.5,
+   "or_width_pct": 0.82,
+   "history": {
+    "signals": 39,
+    "target": 4,
+    "stop": 21,
+    "neither": 14,
+    "avg_net_rs": -22.7
+   },
+   "status": "waiting: no 5-min close above 1356.60 yet (last 1357.60, -0.07% away)"
+  },
+  {
+   "symbol": "ITC.NS",
+   "last": 295.6499938964844,
+   "or_high": 296.9,
+   "or_low": 294.6,
+   "or_width_pct": 0.77,
+   "history": {
+    "signals": 33,
+    "target": 4,
+    "stop": 16,
+    "neither": 13,
+    "avg_net_rs": -19.1
+   },
+   "status": "waiting: no 5-min close above 296.90 yet (last 295.65, 0.42% away)"
+  },
+  {
+   "symbol": "SHRIRAMFIN.NS",
+   "last": 982.5,
+   "or_high": 986.3,
+   "or_low": 979.1,
+   "or_width_pct": 0.73,
+   "history": {
+    "signals": 28,
+    "target": 4,
+    "stop": 9,
+    "neither": 15,
+    "avg_net_rs": -25.3
+   },
+   "status": "waiting: no 5-min close above 986.30 yet (last 982.50, 0.39% away)"
+  },
+  {
+   "symbol": "HINDALCO.NS",
+   "last": 927.4500122070312,
+   "or_high": 929.0,
+   "or_low": 912.9,
+   "or_width_pct": 1.73,
+   "history": {
+    "signals": 34,
+    "target": 2,
+    "stop": 16,
+    "neither": 16,
+    "avg_net_rs": -14.9
+   },
+   "status": "triggered 09:40 close 929.45",
+   "plan": {
+    "qty": 10,
+    "entry": 929.45,
+    "stop": 920.95,
+    "target": 948.45,
+    "position": 9295.0,
+    "net_loss": 109.83,
+    "net_profit": 164.84,
+    "charges_at_stop": 24.83,
+    "stop_pct": 0.91,
+    "target_pct": 2.04,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 933.5999755859375,
+   "low_since": 929.2999877929688
+  },
+  {
+   "symbol": "PNB.NS",
+   "last": 149.25,
+   "or_high": 148.65,
+   "or_low": 144.32,
+   "or_width_pct": 2.91,
+   "history": {
+    "signals": 36,
+    "target": 6,
+    "stop": 12,
+    "neither": 18,
+    "avg_net_rs": -8.5
+   },
+   "status": "triggered 09:40 close 149.23",
+   "plan": {
+    "qty": 67,
+    "entry": 149.23,
+    "stop": 146.45,
+    "target": 154.45,
+    "position": 9998.0,
+    "net_loss": 212.7,
+    "net_profit": 321.65,
+    "charges_at_stop": 26.44,
+    "stop_pct": 1.86,
+    "target_pct": 3.5,
+    "passes": false
+   },
+   "since_trigger": "neither",
+   "high_since": 149.75,
+   "low_since": 149.0500030517578
+  },
+  {
+   "symbol": "MAXHEALTH.NS",
+   "last": 1025.4000244140625,
+   "or_high": 1038.9,
+   "or_low": 1016.35,
+   "or_width_pct": 2.17,
+   "history": {
+    "signals": 37,
+    "target": 4,
+    "stop": 17,
+    "neither": 16,
+    "avg_net_rs": -25.3
+   },
+   "status": "waiting: no 5-min close above 1038.90 yet (last 1025.40, 1.32% away)"
+  },
+  {
+   "symbol": "UNIONBANK.NS",
+   "last": 208.8699951171875,
+   "or_high": 208.16,
+   "or_low": 206.23,
+   "or_width_pct": 0.93,
+   "history": {
+    "signals": 34,
+    "target": 3,
+    "stop": 20,
+    "neither": 11,
+    "avg_net_rs": -37.5
+   },
+   "status": "triggered 09:40 close 208.46",
+   "plan": {
+    "qty": 47,
+    "entry": 208.46,
+    "stop": 207.15,
+    "target": 211.85,
+    "position": 9798.0,
+    "net_loss": 87.67,
+    "net_profit": 132.96,
+    "charges_at_stop": 26.1,
+    "stop_pct": 0.63,
+    "target_pct": 1.63,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 209.35000610351562,
+   "low_since": 208.3699951171875
+  },
+  {
+   "symbol": "ADANIPOWER.NS",
+   "last": 205.85000610351562,
+   "or_high": 206.59,
+   "or_low": 204.32,
+   "or_width_pct": 1.1,
+   "history": {
+    "signals": 33,
+    "target": 6,
+    "stop": 15,
+    "neither": 12,
+    "avg_net_rs": -8.3
+   },
+   "status": "waiting: no 5-min close above 206.59 yet (last 205.85, 0.36% away)"
+  },
+  {
+   "symbol": "CANBK.NS",
+   "last": 135.72000122070312,
+   "or_high": 134.3,
+   "or_low": 132.2,
+   "or_width_pct": 1.56,
+   "history": {
+    "signals": 33,
+    "target": 2,
+    "stop": 20,
+    "neither": 11,
+    "avg_net_rs": -42.7
+   },
+   "status": "triggered 09:35 close 134.60",
+   "plan": {
+    "qty": 74,
+    "entry": 134.6,
+    "stop": 133.25,
+    "target": 137.55,
+    "position": 9960.0,
+    "net_loss": 126.35,
+    "net_profit": 190.46,
+    "charges_at_stop": 26.45,
+    "stop_pct": 1.0,
+    "target_pct": 2.19,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 135.89999389648438,
+   "low_since": 134.58999633789062
+  },
+  {
+   "symbol": "JIOFIN.NS",
+   "last": 226.97999572753906,
+   "or_high": 227.59,
+   "or_low": 225.52,
+   "or_width_pct": 0.91,
+   "history": {
+    "signals": 34,
+    "target": 1,
+    "stop": 20,
+    "neither": 13,
+    "avg_net_rs": -46.0
+   },
+   "status": "waiting: no 5-min close above 227.59 yet (last 226.98, 0.27% away)"
+  },
+  {
+   "symbol": "BANKBARODA.NS",
+   "last": 272.5199890136719,
+   "or_high": 271.74,
+   "or_low": 269.75,
+   "or_width_pct": 0.73,
+   "history": {
+    "signals": 35,
+    "target": 5,
+    "stop": 23,
+    "neither": 7,
+    "avg_net_rs": -31.0
+   },
+   "status": "triggered 09:40 close 272.58",
+   "plan": {
+    "qty": 36,
+    "entry": 272.58,
+    "stop": 270.7,
+    "target": 277.25,
+    "position": 9813.0,
+    "net_loss": 93.81,
+    "net_profit": 141.71,
+    "charges_at_stop": 26.13,
+    "stop_pct": 0.69,
+    "target_pct": 1.71,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 273.1099853515625,
+   "low_since": 272.3399963378906
+  },
+  {
+   "symbol": "DRREDDY.NS",
+   "last": 1371.5,
+   "or_high": 1377.0,
+   "or_low": 1370.0,
+   "or_width_pct": 0.51,
+   "history": {
+    "signals": 39,
+    "target": 2,
+    "stop": 22,
+    "neither": 15,
+    "avg_net_rs": -30.2
+   },
+   "status": "waiting: no 5-min close above 1377.00 yet (last 1371.50, 0.40% away)"
+  },
+  {
+   "symbol": "VEDL.NS",
+   "last": 253.1199951171875,
+   "or_high": 254.16,
+   "or_low": 249.38,
+   "or_width_pct": 1.88,
+   "history": {
+    "signals": 30,
+    "target": 1,
+    "stop": 13,
+    "neither": 16,
+    "avg_net_rs": -43.4
+   },
+   "status": "waiting: no 5-min close above 254.16 yet (last 253.12, 0.41% away)"
+  },
+  {
+   "symbol": "ADANIGREEN.NS",
+   "last": 1417.5,
+   "or_high": 1419.7,
+   "or_low": 1404.5,
+   "or_width_pct": 1.07,
+   "history": {
+    "signals": 33,
+    "target": 5,
+    "stop": 12,
+    "neither": 16,
+    "avg_net_rs": -5.2
+   },
+   "status": "triggered 09:50 close 1420.80",
+   "plan": {
+    "qty": 7,
+    "entry": 1420.8,
+    "stop": 1412.05,
+    "target": 1443.6,
+    "position": 9946.0,
+    "net_loss": 87.71,
+    "net_profit": 131.87,
+    "charges_at_stop": 26.46,
+    "stop_pct": 0.62,
+    "target_pct": 1.6,
+    "passes": true
+   }
+  },
+  {
+   "symbol": "DLF.NS",
+   "last": 770.1500244140625,
+   "or_high": 764.25,
+   "or_low": 754.05,
+   "or_width_pct": 1.33,
+   "history": {
+    "signals": 46,
+    "target": 6,
+    "stop": 22,
+    "neither": 18,
+    "avg_net_rs": -30.2
+   },
+   "status": "triggered 09:35 close 766.15",
+   "plan": {
+    "qty": 13,
+    "entry": 766.15,
+    "stop": 759.1,
+    "target": 781.95,
+    "position": 9960.0,
+    "net_loss": 118.11,
+    "net_profit": 177.58,
+    "charges_at_stop": 26.46,
+    "stop_pct": 0.92,
+    "target_pct": 2.06,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 772.9000244140625,
+   "low_since": 765.75
+  },
+  {
+   "symbol": "NESTLEIND.NS",
+   "last": 1297.5999755859375,
+   "or_high": 1307.7,
+   "or_low": 1295.8,
+   "or_width_pct": 0.91,
+   "history": {
+    "signals": 32,
+    "target": 2,
+    "stop": 18,
+    "neither": 12,
+    "avg_net_rs": -22.4
+   },
+   "status": "waiting: no 5-min close above 1307.70 yet (last 1297.60, 0.78% away)"
+  },
+  {
+   "symbol": "ADANIENSOL.NS",
+   "last": 1460.699951171875,
+   "or_high": 1473.0,
+   "or_low": 1446.1,
+   "or_width_pct": 1.83,
+   "history": {
+    "signals": 34,
+    "target": 6,
+    "stop": 17,
+    "neither": 11,
+    "avg_net_rs": -18.9
+   },
+   "status": "waiting: no 5-min close above 1473.00 yet (last 1460.70, 0.84% away)"
+  },
+  {
+   "symbol": "IOC.NS",
+   "last": 144.91000366210938,
+   "or_high": 146.17,
+   "or_low": 143.8,
+   "or_width_pct": 1.62,
+   "history": {
+    "signals": 27,
+    "target": 0,
+    "stop": 9,
+    "neither": 18,
+    "avg_net_rs": -16.6
+   },
+   "status": "waiting: no 5-min close above 146.17 yet (last 144.91, 0.87% away)"
+  },
+  {
+   "symbol": "BPCL.NS",
+   "last": 307.8500061035156,
+   "or_high": 308.85,
+   "or_low": 306.8,
+   "or_width_pct": 0.66,
+   "history": {
+    "signals": 26,
+    "target": 5,
+    "stop": 11,
+    "neither": 10,
+    "avg_net_rs": -16.4
+   },
+   "status": "waiting: no 5-min close above 308.85 yet (last 307.85, 0.32% away)"
+  },
+  {
+   "symbol": "VAML.NS",
+   "last": 392.5,
+   "or_high": 393.0,
+   "or_low": 382.25,
+   "or_width_pct": 2.74,
+   "history": {
+    "signals": 31,
+    "target": 3,
+    "stop": 17,
+    "neither": 11,
+    "avg_net_rs": -38.7
+   },
+   "status": "triggered 09:50 close 393.10",
+   "plan": {
+    "qty": 25,
+    "entry": 393.1,
+    "stop": 387.6,
+    "target": 404.05,
+    "position": 9828.0,
+    "net_loss": 163.58,
+    "net_profit": 246.17,
+    "charges_at_stop": 26.08,
+    "stop_pct": 1.4,
+    "target_pct": 2.79,
+    "passes": true
+   }
+  },
+  {
+   "symbol": "TATACONSUM.NS",
+   "last": 1122.0,
+   "or_high": 1126.1,
+   "or_low": 1118.4,
+   "or_width_pct": 0.68,
+   "history": {
+    "signals": 27,
+    "target": 2,
+    "stop": 11,
+    "neither": 14,
+    "avg_net_rs": -11.9
+   },
+   "status": "waiting: no 5-min close above 1126.10 yet (last 1122.00, 0.37% away)"
+  },
+  {
+   "symbol": "GAIL.NS",
+   "last": 187.72999572753906,
+   "or_high": 187.6,
+   "or_low": 186.58,
+   "or_width_pct": 0.54,
+   "history": {
+    "signals": 33,
+    "target": 4,
+    "stop": 18,
+    "neither": 11,
+    "avg_net_rs": -27.7
+   },
+   "status": "triggered 09:35 close 187.62",
+   "plan": {
+    "qty": 53,
+    "entry": 187.62,
+    "stop": 187.05,
+    "target": 189.75,
+    "position": 9944.0,
+    "net_loss": 56.71,
+    "net_profit": 85.22,
+    "charges_at_stop": 26.5,
+    "stop_pct": 0.3,
+    "target_pct": 1.14,
+    "passes": true
+   },
+   "since_trigger": "neither",
+   "high_since": 187.9600067138672,
+   "low_since": 187.42999267578125
+  },
+  {
+   "symbol": "JINDALSTEL.NS",
+   "last": 1136.800048828125,
+   "or_high": 1135.9,
+   "or_low": 1119.7,
+   "or_width_pct": 1.43,
+   "history": {
+    "signals": 39,
+    "target": 7,
+    "stop": 18,
+    "neither": 14,
+    "avg_net_rs": -15.4
+   },
+   "status": "triggered 09:50 close 1138.20",
+   "plan": {
+    "qty": 8,
+    "entry": 1138.2,
+    "stop": 1127.75,
+    "target": 1161.55,
+    "position": 9106.0,
+    "net_loss": 107.96,
+    "net_profit": 162.11,
+    "charges_at_stop": 24.36,
+    "stop_pct": 0.92,
+    "target_pct": 2.05,
+    "passes": true
+   }
+  },
+  {
+   "symbol": "GODREJCP.NS",
+   "last": 893.5999755859375,
+   "or_high": 907.0,
+   "or_low": 896.25,
+   "or_width_pct": 1.19,
+   "history": {
+    "signals": 30,
+    "target": 3,
+    "stop": 9,
+    "neither": 18,
+    "avg_net_rs": -9.9
+   },
+   "status": "waiting: no 5-min close above 907.00 yet (last 893.60, 1.50% away)"
+  },
+  {
+   "symbol": "TATACAP.NS",
+   "last": 348.20001220703125,
+   "or_high": 351.6,
+   "or_low": 350.0,
+   "or_width_pct": 0.46,
+   "history": {
+    "signals": 28,
+    "target": 3,
+    "stop": 15,
+    "neither": 10,
+    "avg_net_rs": -27.6
+   },
+   "status": "waiting: no 5-min close above 351.60 yet (last 348.20, 0.98% away)"
+  }
+ ]
+}

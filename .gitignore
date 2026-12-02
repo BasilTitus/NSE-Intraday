@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+app/config.json
+app/state.json
+trader/bars5m_cache.json
+*.log

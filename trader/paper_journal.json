@@ -1,0 +1,19 @@
+[
+ {
+  "date": "2026-11-19",
+  "entry_time": "11:25:43",
+  "symbol": "ONGC.NS",
+  "setup": "Long opening-range break",
+  "call_quality": "COIN TOSS",
+  "side": "long",
+  "qty": 456,
+  "entry": 224.85,
+  "stop": 223.95,
+  "target": null,
+  "exit_rule": "stop or 15:00",
+  "planned_net_loss": 495,
+  "result": -4.39,
+  "exit": 225.16,
+  "exit_reason": "15:00"
+ }
+]

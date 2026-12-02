@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Intraday Desk</title>
+<meta name="theme-color" content="#0f1720">
+<style>
+:root{
+  --bg:#f6f7f9;--card:#ffffff;--ink:#14181f;--muted:#5f6b7a;--line:#e3e7ec;
+  --accent:#2f6fde;--good:#14804a;--bad:#c2362b;--warn:#a86400;--chip:#eef1f5;
+  --good-bg:#e7f5ed;--bad-bg:#fbeceb;--warn-bg:#fdf3e2;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1720;--card:#17212c;--ink:#e8edf3;--muted:#93a1b1;--line:#263342;
+    --accent:#6ea2ff;--good:#3ccf7f;--bad:#ff6b5e;--warn:#f2b046;--chip:#1f2b38;
+    --good-bg:#12301f;--bad-bg:#3a1714;--warn-bg:#3a2a0f;}
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px 0}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h1{font-size:17px;margin:0;font-weight:650;letter-spacing:.2px}
+.clock{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+nav{display:flex;gap:2px;overflow-x:auto;margin-top:8px}
+nav button{flex:1;min-width:64px;border:0;background:none;color:var(--muted);padding:9px 6px 10px;font:inherit;font-size:14px;border-bottom:2px solid transparent;cursor:pointer}
+nav button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+nav .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--good);margin-left:4px;vertical-align:middle}
+main{max-width:760px;margin:0 auto;padding:14px 16px 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat .k{color:var(--muted);font-size:12px}.stat .v{font-size:19px;font-weight:650;font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}.small{font-size:13px}
+.good{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;background:var(--chip)}
+.pill.good{background:var(--good-bg)}.pill.bad{background:var(--bad-bg)}.pill.warn{background:var(--warn-bg)}
+button.primary,button.secondary,button.danger{font:inherit;font-weight:600;border-radius:10px;padding:11px 16px;border:1px solid transparent;cursor:pointer}
+button.primary{background:var(--accent);color:#fff}
+button.secondary{background:var(--chip);color:var(--ink);border-color:var(--line)}
+button.danger{background:var(--bad);color:#fff}
+button:disabled{opacity:.55;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+input,select{width:100%;font:inherit;padding:10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;border:0;padding:10px;font:inherit;background:var(--card);color:var(--muted);cursor:pointer}
+.seg button.on.long{background:var(--good-bg);color:var(--good);font-weight:650}
+.seg button.on.short{background:var(--bad-bg);color:var(--bad);font-weight:650}
+pre{white-space:pre-wrap;word-break:break-word;font:12px/1.5 ui-monospace,Consolas,monospace;margin:0}
+details summary{cursor:pointer;color:var(--muted);font-size:13px;margin-bottom:8px}
+.ticket{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-variant-numeric:tabular-nums}
+.ticket .k{color:var(--muted)}
+.big{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
+.bar{position:relative;height:10px;border-radius:6px;background:linear-gradient(90deg,var(--bad-bg),var(--chip),var(--good-bg));margin:18px 0 26px}
+.bar .m{position:absolute;top:-5px;width:3px;height:20px;border-radius:2px}
+.bar .lbl{position:absolute;top:20px;font-size:11px;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.log div{padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.log div:last-child{border:0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap}td.nw{white-space:nowrap}
+.tablewrap{overflow-x:auto}
+.err{background:var(--bad-bg);color:var(--bad);padding:10px;border-radius:9px;margin-top:10px;font-size:14px}
+.note{background:var(--warn-bg);color:var(--warn);padding:10px;border-radius:9px;margin-top:10px;font-size:14px}
+svg text{fill:var(--muted);font-size:10px}
+ol{padding-left:20px;margin:6px 0}ol li{margin:6px 0}
+code{background:var(--chip);padding:1px 6px;border-radius:5px;font-size:13px;word-break:break-all}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1>Intraday Desk</h1><span class="clock" id="clock">-</span></div>
+  <nav id="nav">
+    <button data-t="today" class="on">Today</button>
+    <button data-t="trade">Trade<span id="tradedot"></span></button>
+    <button data-t="check">Check</button>
+    <button data-t="journal">Journal</button>
+    <button data-t="alerts">Alerts</button>
+  </nav>
+</header>
+<main>
+
+<section id="today" class="on">
+  <div class="card grid" id="statgrid"></div>
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <div><b>Morning scan</b><div class="muted small">Runs morning.py: rule pick, rating, buy/sell pressure, market trend, ticket.</div></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button class="primary" id="scanbtn">Scan now</button>
+      <select id="maxage" style="width:auto"><option value="10">Fresh signals (10 min)</option><option value="30">Last 30 min</option><option value="120">Last 2 hours</option></select>
+      <label class="row small" style="margin:0;color:var(--ink)"><input type="checkbox" id="paperscan" style="width:auto"> Paper mode</label>
+    </div>
+    <div id="scanerr"></div>
+  </div>
+  <div id="scanres"></div>
+</section>
+
+<section id="trade">
+  <div id="tradebox"></div>
+</section>
+
+<section id="check">
+  <div class="card">
+    <div class="fields">
+      <div><label>Stock (NSE symbol)</label><input id="ck_sym" placeholder="e.g. IRFC" autocapitalize="characters"></div>
+      <div><label>Side to check</label><div class="seg" id="ck_side"><button class="on long" data-s="long">Long</button><button data-s="short" class="short">Short</button></div></div>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="primary" id="ckbtn">Check</button></div>
+    <div id="ckerr"></div>
+  </div>
+  <div id="ckres"></div>
+</section>
+
+<section id="journal"><div id="jbox"><div class="card muted">Loading...</div></div></section>
+
+<section id="alerts">
+  <div class="card">
+    <b>Phone alerts (ntfy)</b>
+    <ol class="small">
+      <li>Install the free <b>ntfy</b> app (Play Store / App Store). No account needed.</li>
+      <li>Tap <b>+</b>, choose subscribe to topic, and enter: <code id="topic">-</code></li>
+      <li>Tap <b>Send test alert</b> below. You should get a notification within a few seconds.</li>
+    </ol>
+    <p class="small muted">Alerts fire once each for: near stop, stop touched, near target, target touched, 14:50, 15:00, and if the monitor was paused (laptop asleep). Anyone who knows the topic name could read the alerts, so keep it private.</p>
+    <button class="primary" id="testalert">Send test alert</button>
+    <div id="alertres"></div>
+  </div>
+  <div class="card small muted">
+    The app never places orders. Enter every trade on Groww yourself, then log it on the Trade tab so the monitor and alerts start.
+    While a trade is monitored, Windows is asked not to sleep; closing the lid still sleeps the laptop.
+  </div>
+</section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt=(n,d=2)=>n==null||isNaN(n)?"-":Number(n).toLocaleString("en-IN",{minimumFractionDigits:d,maximumFractionDigits:d});
+const rs=n=>n==null?"-":(n<0?"−₹":"₹")+fmt(Math.abs(n),0);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function api(path,body){
+  const r=await fetch(path,body?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}:{});
+  const j=await r.json().catch(()=>({error:"bad response ("+r.status+")"}));
+  if(!r.ok||j.error) throw new Error(j.error||("HTTP "+r.status));
+  return j;
+}
+// Groww fees, same as nse_scan.fees
+function fees(buy,sell){
+  const brk=[buy,sell].reduce((a,v)=>a+Math.min(20,Math.max(5,.001*v)),0);
+  const stt=Math.round(.00025*sell),stamp=.00003*buy,exch=.0000327*(buy+sell),gst=.18*(brk+exch);
+  return brk+stt+stamp+exch+gst;
+}
+function plan(side,e,s,t,q){
+  if(!(e>0&&s>0&&q>0))return null;
+  const L=side==="long";
+  if(L&&s>=e||!L&&s<=e)return{err:"Stop must be "+(L?"below":"above")+" the entry for a "+side+"."};
+  const loss=L?q*(e-s)+fees(q*e,q*s):q*(s-e)+fees(q*s,q*e);
+  let prof=null;if(t>0)prof=L?q*(t-e)-fees(q*e,q*t):q*(e-t)-fees(q*t,q*e);
+  return{loss,prof,pos:q*e,ratio:prof!=null?prof/loss:null};
+}
+
+// tabs
+let tab="today";
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{
+  tab=b.dataset.t;
+  document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===tab));
+  if(tab==="journal")loadJournal();
+  refresh();
+});
+
+// status
+let S=null;
+async function refresh(){
+  try{S=await api("/api/status");}catch(e){$("#clock").textContent="offline: "+e.message;return;}
+  $("#clock").textContent=S.time+" IST";
+  $("#topic").textContent=S.topic;
+  $("#tradedot").innerHTML=S.trade?'<span class="dot"></span>':"";
+  const n=S.nifty;
+  $("#statgrid").innerHTML=[
+    ["Entry window",S.window==="open"?'<span class="good">Open</span>':'<span class="muted">Closed</span>',"9:30–14:15 IST"],
+    ["Nifty since open",n==null?"-":'<span class="'+(n>0.15?"good":n<-0.15?"bad":"")+'">'+(n>0?"+":"")+fmt(n)+"%</span>",n==null?"":n>0.15?"Rising: longs go with it":n<-0.15?"Falling: shorts go with it":"Flat"],
+    ["Capital",rs(S.capital),"Max position "+rs(S.max_position)],
+    ["Real trades today",String(S.traded_today),S.traded_today?"1-trade rule used":"Rule: 1 per day"],
+  ].map(([k,v,s])=>`<div class="stat"><div class="k">${k}</div><div class="v">${v}</div><div class="muted small">${esc(s)}</div></div>`).join("");
+  renderTrade();
+}
+setInterval(refresh,15000);
+
+// scan
+let lastTicket=null;
+function hl(text){
+  return esc(text)
+    .replace(/(AGREES with the \w+)/g,'<b class="good">$1</b>')
+    .replace(/(AGAINST the \w+|AGAINST it)/g,'<b class="bad">$1</b>')
+    .replace(/(CALL QUALITY: [A-Z ]+)/g,'<b>$1</b>')
+    .replace(/(WARNING:[^\n]*)/g,'<span class="warn">$1</span>')
+    .replace(/(--- GROWW TICKET[^\n]*)/g,'<b>$1</b>');
+}
+function grab(out,re){const m=out.match(re);return m?m[1].trim():null}
+$("#scanbtn").onclick=async()=>{
+  const b=$("#scanbtn");b.disabled=true;b.textContent="Scanning… (up to 1–2 min)";$("#scanerr").innerHTML="";
+  try{
+    const r=await api("/api/scan",{paper:$("#paperscan").checked,max_age:+$("#maxage").value});
+    lastTicket=r.ticket;
+    const out=r.output;
+    let head="";
+    if(r.ticket){
+      const t=r.ticket,p=plan(t.side,t.entry,t.stop,t.target,t.qty)||{};
+      const press=grab(out,/BUY\/SELL PRESSURE[^:]*: ([^\n]+)/);
+      const mkt=grab(out,/Market trend: ([^\n]+)/);
+      const q=t.call_quality||"";
+      const qc=/GOOD|FAIR/.test(q)?"good":/SKIP|LOW/.test(q)?"bad":"warn";
+      head=`<div class="card">
+        <div class="row" style="justify-content:space-between"><div><span class="pill ${t.side==="long"?"good":"bad"}">${t.side.toUpperCase()}</span> <b style="font-size:18px">${esc(t.symbol)}</b></div><span class="pill ${qc}">${esc(q)}</span></div>
+        <div class="muted small" style="margin:4px 0 10px">${esc(t.setup||"")}</div>
+        <div class="ticket">
+          <span class="k">${t.side==="long"?"BUY":"SELL"}</span><span><b>${t.qty}</b> @ limit <b>${fmt(t.entry)}</b> · Intraday (MIS)</span>
+          <span class="k">Stop (SL-M)</span><span>${fmt(t.stop)} · loss ${rs(p.loss)}</span>
+          <span class="k">Target 1</span><span>${fmt(t.target)} · profit ${rs(p.prof)}${p.ratio?" ("+fmt(p.ratio)+"x)":""}</span>
+          <span class="k">Exit by</span><span>15:00 at market</span>
+        </div>
+        ${press?`<div style="margin-top:10px" class="small"><b>Pressure:</b> ${hl(press)}</div>`:""}
+        ${mkt?`<div class="small"><b>Market:</b> ${hl(mkt)}</div>`:""}
+        <div class="row" style="margin-top:12px"><button class="secondary" id="useticket">I placed this on Groww → monitor it</button></div>
+        <div class="muted small" style="margin-top:6px">Only if you decide to take it. Check the price is still past the trigger before ordering.</div>
+      </div>`;
+    }else{
+      const first=out.split("\n").filter(l=>/No fresh signal|OUTSIDE|already logged|Scan:/.test(l)).join("\n");
+      head=`<div class="card"><b>No ticket</b><pre class="muted" style="margin-top:6px">${esc(first||"See the full output below.")}</pre></div>`;
+    }
+    $("#scanres").innerHTML=head+`<div class="card"><details ${r.ticket?"":"open"}><summary>Full scan output (${esc(r.ran)})</summary><pre>${hl(out)}</pre></details></div>`;
+    const u=$("#useticket");if(u)u.onclick=()=>{fillForm(lastTicket);document.querySelector('#nav button[data-t="trade"]').click();};
+  }catch(e){$("#scanerr").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+  b.disabled=false;b.textContent="Scan now";
+};
+
+// trade
+let form={side:"long",symbol:"",entry:"",stop:"",target:"",qty:"",paper:false,setup:"",call_quality:""};
+function fillForm(t){if(!t)return;form=Object.assign(form,{side:t.side,symbol:t.symbol,entry:t.entry,stop:t.stop,target:t.target||"",qty:t.qty,setup:t.setup||"",call_quality:t.call_quality||""});formDrawn=false;renderTrade(true)}
+let formDrawn=false,tradeDrawn=null;
+function renderTrade(force){
+  const box=$("#tradebox");
+  if(S&&S.trade){formDrawn=false;drawLive(box);return}
+  if(formDrawn&&!force)return;
+  formDrawn=true;tradeDrawn=null;
+  box.innerHTML=`<div class="card">
+    <b>Log a trade you placed on Groww</b><div class="muted small">Starts the live monitor and phone alerts, and writes it to the journal.</div>
+    <div style="margin-top:12px"><div class="seg" id="f_side"><button data-s="long" class="long">Long (buy first)</button><button data-s="short" class="short">Short (sell first)</button></div></div>
+    <div class="fields" style="margin-top:10px">
+      <div><label>Stock</label><input id="f_symbol" autocapitalize="characters" placeholder="IRFC"></div>
+      <div><label>Quantity</label><input id="f_qty" inputmode="numeric"></div>
+      <div><label>Entry fill price</label><input id="f_entry" inputmode="decimal"></div>
+      <div><label>Stop (SL-M trigger)</label><input id="f_stop" inputmode="decimal"></div>
+      <div><label>Target (optional)</label><input id="f_target" inputmode="decimal" placeholder="none = hold to 15:00"></div>
+      <div><label>&nbsp;</label><label class="row" style="color:var(--ink);font-size:14px;margin:8px 0 0"><input type="checkbox" id="f_paper" style="width:auto"> Paper trade</label></div>
+    </div>
+    <div id="f_preview" class="small" style="margin-top:12px"></div>
+    <div class="row" style="margin-top:12px"><button class="primary" id="f_go">Start monitoring</button></div>
+    <div id="f_err"></div>
+  </div>`;
+  for(const k of["symbol","qty","entry","stop","target"]){const el=$("#f_"+k);el.value=form[k]??"";el.oninput=()=>{form[k]=el.value;preview()}}
+  $("#f_paper").checked=form.paper;$("#f_paper").onchange=e=>form.paper=e.target.checked;
+  const seg=()=>document.querySelectorAll("#f_side button").forEach(b=>b.classList.toggle("on",b.dataset.s===form.side));
+  document.querySelectorAll("#f_side button").forEach(b=>b.onclick=()=>{form.side=b.dataset.s;seg();preview()});seg();
+  preview();
+  $("#f_go").onclick=async()=>{
+    $("#f_err").innerHTML="";
+    try{
+      const r=await api("/api/trade/open",{...form,entry:+form.entry,stop:+form.stop,target:form.target?+form.target:null,qty:+form.qty});
+      if(r.warnings&&r.warnings.length)alert("Logged, with warnings:\n- "+r.warnings.join("\n- "));
+      await refresh();
+    }catch(e){$("#f_err").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+  };
+}
+function preview(){
+  const p=plan(form.side,+form.entry,+form.stop,+form.target,+form.qty);const el=$("#f_preview");if(!el)return;
+  if(!p){el.innerHTML='<span class="muted">Fill in entry, stop and quantity to see the plan.</span>';return}
+  if(p.err){el.innerHTML=`<span class="bad">${esc(p.err)}</span>`;return}
+  const cap=S&&S.max_loss||2000;
+  el.innerHTML=`Position ${rs(p.pos)} · <b class="${p.loss>cap?"bad":""}">loss at stop ${rs(p.loss)}</b>`+
+    (p.prof!=null?` · profit at target ${rs(p.prof)} (<b class="${p.ratio<1.5?"bad":"good"}">${fmt(p.ratio)}x</b>)`:"")+
+    (p.loss>cap?`<div class="bad">Above your ₹${cap} max loss: reduce quantity.</div>`:"")+
+    (p.ratio!=null&&p.ratio<1.5?`<div class="warn">Below the 1.5x rule.</div>`:"");
+}
+function drawLive(box){
+  const t=S.trade,m=S.monitor||{},L=t.side==="long";
+  const key=t.started;
+  if(tradeDrawn!==key){
+    tradeDrawn=key;
+    box.innerHTML=`<div class="card">
+      <div class="row" style="justify-content:space-between"><div><span class="pill ${L?"good":"bad"}">${L?"LONG":"SHORT"}</span> <b style="font-size:18px">${esc(t.symbol)}</b> ${t.paper?'<span class="pill">PAPER</span>':""}</div><span class="muted small" id="lv_chk"></span></div>
+      <div class="row" style="justify-content:space-between;margin-top:10px;align-items:flex-end">
+        <div><div class="muted small">Net if closed now</div><div class="big" id="lv_net">-</div></div>
+        <div style="text-align:right"><div class="muted small">Price</div><div style="font-size:22px;font-weight:650" id="lv_px">-</div></div>
+      </div>
+      <div class="bar" id="lv_bar"></div>
+      <div class="ticket small">
+        <span class="k">${L?"Bought":"Sold"}</span><span>${t.qty} @ ${fmt(t.entry)}</span>
+        <span class="k">Stop</span><span>${fmt(t.stop)} <span class="muted" id="lv_ts"></span></span>
+        <span class="k">Target</span><span>${t.target?fmt(t.target):"none (hold to 15:00)"} <span class="muted" id="lv_tt"></span></span>
+      </div>
+      <div id="lv_err"></div>
+    </div>
+    <div class="card">
+      <b>Close the trade</b><div class="muted small">After it exits on Groww, enter the actual average fill (Groww position view).</div>
+      <div class="fields" style="margin-top:10px">
+        <div><label>Exit fill price</label><input id="c_px" inputmode="decimal"></div>
+        <div><label>Reason</label><select id="c_reason"><option>stop-loss hit</option><option>target hit</option><option>time exit 15:00</option><option>manual exit</option></select></div>
+      </div>
+      <div class="row" style="margin-top:10px"><button class="danger" id="c_go">Log exit &amp; stop monitor</button><button class="secondary" id="c_stop">Stop monitor only</button></div>
+      <div id="c_err"></div>
+    </div>
+    <div class="card"><b>Monitor log</b><div class="log" id="lv_log"></div></div>`;
+    $("#c_go").onclick=async()=>{
+      $("#c_err").innerHTML="";
+      try{const r=await api("/api/trade/close",{exit_fill:+$("#c_px").value,reason:$("#c_reason").value});
+        alert("Logged. Net "+rs(r.net)+" (gross "+rs(r.gross)+", charges "+rs(r.charges)+", estimated).");formDrawn=false;await refresh();
+      }catch(e){$("#c_err").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+    };
+    $("#c_stop").onclick=async()=>{if(!confirm("Stop monitoring without logging an exit? The journal entry stays open."))return;await api("/api/trade/stop-monitor",{});formDrawn=false;await refresh()};
+  }
+  const net=m.net;
+  $("#lv_chk").textContent=m.checked?"checked "+m.checked:"starting…";
+  $("#lv_net").innerHTML=net==null?"-":`<span class="${net>=0?"good":"bad"}">${rs(net)}</span>`;
+  $("#lv_px").textContent=m.price!=null?fmt(m.price):"-";
+  $("#lv_ts").textContent=m.to_stop!=null?"("+fmt(m.to_stop)+" away)":"";
+  $("#lv_tt").textContent=m.to_target!=null?"("+fmt(m.to_target)+" away)":"";
+  $("#lv_err").innerHTML=m.error?`<div class="err">${esc(m.error)}</div>`:"";
+  // stop → entry → target bar
+  const lo=t.stop,hi=t.target||(t.entry+(t.entry-t.stop)*1.5);
+  const pos=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100));
+  let marks=`<div class="m" style="left:${pos(t.entry)}%;background:var(--muted)"></div><div class="lbl" style="left:${pos(t.entry)}%">entry</div>`+
+    `<div class="lbl" style="left:0;transform:none">stop ${fmt(t.stop)}</div><div class="lbl" style="right:0;left:auto;transform:none">${t.target?"target "+fmt(t.target):""}</div>`;
+  if(m.price!=null)marks+=`<div class="m" style="left:${pos(m.price)}%;background:var(--accent);width:5px"></div>`;
+  $("#lv_bar").innerHTML=marks;
+  $("#lv_log").innerHTML=(S.log||[]).slice().reverse().map(l=>`<div><span class="muted">${esc(l.t)}</span> ${esc(l.text)}${l.alert?` <span class="pill ${l.alert==="sent"?"good":"bad"}">alert ${esc(l.alert)}</span>`:""}</div>`).join("")||'<div class="muted">No events yet.</div>';
+}
+
+// check
+let ckSide="long";
+document.querySelectorAll("#ck_side button").forEach(b=>b.onclick=()=>{ckSide=b.dataset.s;document.querySelectorAll("#ck_side button").forEach(x=>x.classList.toggle("on",x===b))});
+$("#ckbtn").onclick=async()=>{
+  const sym=$("#ck_sym").value.trim();if(!sym)return;
+  const b=$("#ckbtn");b.disabled=true;$("#ckerr").innerHTML="";
+  try{
+    const r=await api("/api/check?symbol="+encodeURIComponent(sym)+"&side="+ckSide);
+    const chg=r.prev_close&&r.price?(r.price/r.prev_close-1)*100:null;
+    const mk=r.market,mc=mk==="WITH"?"good":mk==="AGAINST"?"bad":"";
+    $("#ckres").innerHTML=`<div class="card">
+      <div class="row" style="justify-content:space-between"><b style="font-size:18px">${esc(r.symbol)}</b><span class="muted small">checking a ${ckSide}</span></div>
+      <div class="grid" style="margin-top:10px">
+        <div class="stat"><div class="k">Price</div><div class="v">${fmt(r.price)}</div><div class="small ${chg>0?"good":"bad"}">${chg==null?"":(chg>0?"+":"")+fmt(chg)+"% today"}</div></div>
+        <div class="stat"><div class="k">VWAP</div><div class="v">${fmt(r.vwap)}</div><div class="small muted">price ${r.price>r.vwap?"above":"below"}</div></div>
+        <div class="stat"><div class="k">Sell / buy volume</div><div class="v">${r.sell??"-"}% / ${r.sell==null?"-":100-r.sell}%</div><div class="small muted">last bars ${esc(r.trend||"-")}</div></div>
+        <div class="stat"><div class="k">Nifty since open</div><div class="v">${r.nifty==null?"-":(r.nifty>0?"+":"")+fmt(r.nifty)+"%"}</div><div class="small"><span class="pill ${mc}">${esc(mk||"-")} the ${ckSide}</span></div></div>
+      </div>
+      <div class="small" style="margin-top:10px"><b>Pressure:</b> ${hl(r.pressure)}</div>
+      <div class="small muted">Day range ${fmt(r.day_low)} – ${fmt(r.day_high)} · prev close ${fmt(r.prev_close)}</div>
+    </div>`+(r.bars&&r.bars.length>1?`<div class="card">${chart(r.bars)}</div>`:"");
+  }catch(e){$("#ckerr").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+  b.disabled=false;
+};
+function chart(bars){
+  const W=Math.round(Math.min(700,Math.max(300,innerWidth-64))),H=220,P=44;let pv=0,v=0;const vw=[];
+  bars.forEach(b=>{pv+=(b.h+b.l+b.c)/3*b.v;v+=b.v;vw.push(v?pv/v:b.c)});
+  const lo=Math.min(...bars.map(b=>b.l)),hi=Math.max(...bars.map(b=>b.h));
+  const x=i=>P+i*(W-P-8)/(bars.length-1),y=p=>8+(hi-p)/(hi-lo||1)*(H-30);
+  const line=a=>a.map((p,i)=>(i?"L":"M")+x(i).toFixed(1)+","+y(p).toFixed(1)).join("");
+  const ticks=[lo,(lo+hi)/2,hi].map(p=>`<text x="2" y="${y(p)+3}">${fmt(p)}</text>`).join("");
+  const xl=[0,Math.floor(bars.length/2),bars.length-1].map(i=>`<text x="${x(i)}" y="${H-4}" text-anchor="middle">${bars[i].t}</text>`).join("");
+  return `<div class="row small" style="gap:14px;margin-bottom:6px"><span><span style="display:inline-block;width:12px;height:3px;background:var(--accent);vertical-align:middle"></span> Price (5-min close)</span><span><span style="display:inline-block;width:12px;height:0;border-top:2px dashed var(--warn);vertical-align:middle"></span> VWAP</span></div>
+  <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Intraday price and VWAP">${ticks}${xl}
+  <path d="${line(vw)}" fill="none" stroke="var(--warn)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="${line(bars.map(b=>b.c))}" fill="none" stroke="var(--accent)" stroke-width="2"/></svg>`;
+}
+
+// journal
+async function loadJournal(){
+  try{
+    const j=await api("/api/journal"),T=j.totals;
+    const rows=j.real.slice().reverse().map(t=>`<tr><td class="nw">${esc(t.date.slice(5))}</td><td><b>${esc(t.symbol.replace(".NS",""))}</b> <span class="muted">${esc(t.side)}</span><div class="muted">${t.qty} @ ${fmt(t.entry_fill)} → ${t.exit_fill==null?'<span class="pill warn">open</span>':fmt(t.exit_fill)}</div></td><td class="n ${t.net_pnl>0?"good":t.net_pnl<0?"bad":""}"><b>${t.net_pnl==null?"-":rs(t.net_pnl)}</b></td></tr>`).join("");
+    const prow=j.paper.slice().reverse().map(t=>`<tr><td class="nw">${esc(t.date.slice(5))}</td><td><b>${esc(t.symbol.replace(".NS",""))}</b> <span class="muted">${esc(t.side)}</span><div class="muted">${t.qty||""} @ ${fmt(t.entry)} → ${t.exit==null?"-":fmt(t.exit)}</div></td><td class="n ${t.result>0?"good":t.result<0?"bad":""}">${t.result==null?"open":rs(t.result)}</td></tr>`).join("");
+    $("#jbox").innerHTML=`<div class="card grid">
+      <div class="stat"><div class="k">Net (real)</div><div class="v ${T.net>=0?"good":"bad"}">${rs(T.net)}</div><div class="muted small">${T.trades} trades · ${T.wins}W ${T.losses}L</div></div>
+      <div class="stat"><div class="k">Gross</div><div class="v">${rs(T.gross)}</div></div>
+      <div class="stat"><div class="k">Charges</div><div class="v">${rs(T.charges)}</div><div class="muted small">${T.gross>0?fmt(T.charges/T.gross*100,0)+"% of gross":""}</div></div>
+      <div class="stat"><div class="k">Avg win / loss</div><div class="v"><span class="good">${rs(T.avg_win)}</span> / <span class="bad">${rs(T.avg_loss)}</span></div></div>
+    </div>
+    <div class="card"><b>Real trades</b><div class="tablewrap"><table><tr><th>Date</th><th>Trade</th><th class="n">Net</th></tr>${rows}</table></div></div>
+    <div class="card"><b>Paper trades</b><div class="tablewrap"><table><tr><th>Date</th><th>Trade</th><th class="n">Result</th></tr>${prow||'<tr><td colspan="3" class="muted">None</td></tr>'}</table></div></div>`;
+  }catch(e){$("#jbox").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+}
+
+// alerts
+$("#testalert").onclick=async()=>{
+  $("#alertres").innerHTML="";
+  try{const r=await api("/api/alert/test",{});$("#alertres").innerHTML=r.ok?'<div class="note" style="background:var(--good-bg);color:var(--good)">Sent. Check your phone.</div>':`<div class="err">${esc(r.error)}</div>`}
+  catch(e){$("#alertres").innerHTML=`<div class="err">${esc(e.message)}</div>`}
+};
+
+refresh();
+</script>
+</body>
+</html>

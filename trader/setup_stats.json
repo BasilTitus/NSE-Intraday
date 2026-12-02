@@ -1,0 +1,106 @@
+{
+ "slippage_pct": 0.03,
+ "capital": 19996,
+ "sessions": [
+  "2026-08-21",
+  "2026-11-18"
+ ],
+ "stats": {
+  "Short opening-range break|net1.5": {
+   "trades": 1846,
+   "avg_net": -47.9,
+   "half1": -2636,
+   "half2": 4212
+  },
+  "Short opening-range break|hold": {
+   "trades": 1846,
+   "avg_net": -2.3,
+   "half1": -1876,
+   "half2": 4478
+  },
+  "Long opening-range break|net1.5": {
+   "trades": 1754,
+   "avg_net": -143.7,
+   "half1": 1630,
+   "half2": -3496
+  },
+  "Long opening-range break|hold": {
+   "trades": 1754,
+   "avg_net": -120.7,
+   "half1": -1827,
+   "half2": -2830
+  },
+  "VWAP pullback (long)|net1.5": {
+   "trades": 1379,
+   "avg_net": -152.7,
+   "half1": -10761,
+   "half2": -3345
+  },
+  "VWAP pullback (long)|hold": {
+   "trades": 1379,
+   "avg_net": -131.6,
+   "half1": -9881,
+   "half2": -3883
+  },
+  "VWAP rejection (short)|net1.5": {
+   "trades": 1616,
+   "avg_net": -78.3,
+   "half1": 577,
+   "half2": 400
+  },
+  "VWAP rejection (short)|hold": {
+   "trades": 1616,
+   "avg_net": -48.6,
+   "half1": 1437,
+   "half2": 4087
+  },
+  "Gap fade (toward fill)|net1.5": {
+   "trades": 297,
+   "avg_net": -27.1,
+   "half1": -4555,
+   "half2": 7085
+  },
+  "Gap fade (toward fill)|hold": {
+   "trades": 297,
+   "avg_net": -37.8,
+   "half1": -5659,
+   "half2": 6518
+  },
+  "Gap and go (with gap)|net1.5": {
+   "trades": 370,
+   "avg_net": -69.6,
+   "half1": -4900,
+   "half2": -3149
+  },
+  "Gap and go (with gap)|hold": {
+   "trades": 370,
+   "avg_net": -94.2,
+   "half1": -5247,
+   "half2": -6622
+  },
+  "Dip buy in daily uptrend|net1.5": {
+   "trades": 308,
+   "avg_net": -229.4,
+   "half1": -1086,
+   "half2": -2355
+  },
+  "Dip buy in daily uptrend|hold": {
+   "trades": 308,
+   "avg_net": -268.5,
+   "half1": -2682,
+   "half2": -4277
+  },
+  "Rally short in downtrend|net1.5": {
+   "trades": 457,
+   "avg_net": -121.6,
+   "half1": -1901,
+   "half2": 1601
+  },
+  "Rally short in downtrend|hold": {
+   "trades": 457,
+   "avg_net": -136.1,
+   "half1": -1544,
+   "half2": 2785
+  }
+ }
+}
