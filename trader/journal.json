@@ -276,5 +276,28 @@
   "net_pnl": 808.11,
   "followed_plan": false,
   "notes": "Stop moved 201.35->201.55 beyond 201.42-201.49 highs; target 196.50 for 1.5x. Nifty -0.73% WITH; pressure AGREES (69% sell since 09:50). Logged from the app 10:25. Groww filled 525 (margin cap), not 527. Early exit at 197.98 on triple bottom 197.80 with shrinking volume; charges per Groww connector."
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "HINDALCO.NS",
+  "setup": "Short opening-range break, signal 09:45",
+  "call_quality": "COIN TOSS",
+  "side": "short",
+  "product": "MIS",
+  "qty": 118,
+  "entry_fill": 917.35,
+  "stop": 924.0,
+  "target": 910.0,
+  "time_exit": "15:00",
+  "planned_net_loss": 871,
+  "planned_net_profit": 782,
+  "est_charges": 86,
+  "exit_fill": null,
+  "exit_reason": null,
+  "gross_pnl": null,
+  "actual_charges": null,
+  "net_pnl": null,
+  "followed_plan": null,
+  "notes": "Rule pick 09:50 (16 fresh signals, 15 short; Nifty -0.52% since open WITH; history n=35 avg +43; pressure sell 54% AGREES). Ticket was 119 @918.25, SL-M 922.45, T1 910.10. User sold 118 @917.35 at 09:52 (Groww screenshot), SL+TGT SL 924.00 / TGT 910.00: ~0.9x net, below the 1.5x rule (user choice). Day high 924.85 at the open. AMBUJACEM sell 290 @375.75 (09:45) did not fill. Logged from a cloud session 09:58; Groww connector signed out, fills from screenshot."
  }
 ]
