@@ -287,17 +287,17 @@
   "qty": 118,
   "entry_fill": 917.35,
   "stop": 924.0,
-  "target": 910.0,
+  "target": 913.0,
   "time_exit": "15:00",
   "planned_net_loss": 871,
   "planned_net_profit": 782,
   "est_charges": 86,
-  "exit_fill": null,
-  "exit_reason": null,
-  "gross_pnl": null,
-  "actual_charges": null,
-  "net_pnl": null,
-  "followed_plan": null,
-  "notes": "Rule pick 09:50 (16 fresh signals, 15 short; Nifty -0.52% since open WITH; history n=35 avg +43; pressure sell 54% AGREES). Ticket was 119 @918.25, SL-M 922.45, T1 910.10. User sold 118 @917.35 at 09:52 (Groww screenshot), SL+TGT SL 924.00 / TGT 910.00: ~0.9x net, below the 1.5x rule (user choice). Day high 924.85 at the open. AMBUJACEM sell 290 @375.75 (09:45) did not fill. Logged from a cloud session 09:58; Groww connector signed out, fills from screenshot."
+  "exit_fill": 913.38,
+  "exit_reason": "early exit ~11:20: user moved TGT to 913.00, filled avg 913.38 (Groww screenshot). Nifty bounced from -0.78% to -0.55% since open (above the 25,630 trigger); heavy absorption volume at 913-914 (83k/112k/87k 5-min bars, 86% buy last 15 min) after a hammer at 911.40 near the 11-30 low 911.30.",
+  "gross_pnl": 468.46,
+  "actual_charges": 85.76,
+  "net_pnl": 382.7,
+  "followed_plan": false,
+  "notes": "Rule pick 09:50 (16 fresh signals, 15 short; Nifty -0.52% since open WITH; history n=35 avg +43; pressure sell 54% AGREES). Ticket was 119 @918.25, SL-M 922.45, T1 910.10. User sold 118 @917.35 at 09:52 (Groww screenshot), SL+TGT SL 924.00 / TGT 910.00: ~0.9x net, below the 1.5x rule (user choice). Day high 924.85 at the open. AMBUJACEM sell 290 @375.75 (09:45) did not fill. Logged from a cloud session 09:58; Groww connector signed out, fills from screenshot. Charges are estimated per CLAUDE.md section 2 (connector signed out); correct from Groww when it is reconnected."
  }
 ]
