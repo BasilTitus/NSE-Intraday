@@ -15,5 +15,20 @@
   "result": -4.39,
   "exit": 225.16,
   "exit_reason": "15:00"
+ },
+ {
+  "date": "2026-12-03",
+  "entry_time": "11:24:43",
+  "symbol": "CANBK.NS",
+  "setup": "VWAP rejection (short)",
+  "call_quality": "LOW PROBABILITY",
+  "side": "short",
+  "qty": 859,
+  "entry": 129.4,
+  "stop": 130.6,
+  "target": null,
+  "exit_rule": "stop or 15:00",
+  "planned_net_loss": 1118,
+  "result": null
  }
 ]
