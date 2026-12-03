@@ -299,5 +299,28 @@
   "net_pnl": 382.7,
   "followed_plan": false,
   "notes": "Rule pick 09:50 (16 fresh signals, 15 short; Nifty -0.52% since open WITH; history n=35 avg +43; pressure sell 54% AGREES). Ticket was 119 @918.25, SL-M 922.45, T1 910.10. User sold 118 @917.35 at 09:52 (Groww screenshot), SL+TGT SL 924.00 / TGT 910.00: ~0.9x net, below the 1.5x rule (user choice). Day high 924.85 at the open. AMBUJACEM sell 290 @375.75 (09:45) did not fill. Logged from a cloud session 09:58; Groww connector signed out, fills from screenshot. Charges are estimated per CLAUDE.md section 2 (connector signed out); correct from Groww when it is reconnected."
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "ETERNAL.NS",
+  "setup": "VWAP pullback (long), signal 11:30",
+  "call_quality": "LOW PROBABILITY",
+  "side": "long",
+  "product": "MIS",
+  "qty": 288,
+  "entry_fill": 376.0,
+  "stop": 372.0,
+  "target": 380.0,
+  "time_exit": "15:00",
+  "planned_net_loss": 1239,
+  "planned_net_profit": 1065,
+  "est_charges": 86,
+  "exit_fill": 372.0,
+  "exit_reason": "stop hit: SELL SL 288 filled 372.00 (~12:50; Groww screenshot). Nifty broke the 25,537 support to 25,486 (-1.13% since open).",
+  "gross_pnl": -1152.0,
+  "actual_charges": 85.76,
+  "net_pnl": -1237.76,
+  "followed_plan": false,
+  "notes": "SECOND trade of the day (1-trade rule waived by the user after the HINDALCO win). I said SKIP at 11:30 and 11:33: long AGAINST a Nifty -0.52% since open, stock history n=24 avg +11, pressure MIXED, resistance 381.80-382.00 capped the target, best version 1.18x (below 1.5x). User bought 288 @376.00 at 11:39, SL+TGT SL 372.00 / TGT 380.00 (~0.86x). ETERNAL topped 378.30 at 11:30 and slid with the Nifty. Charges estimated per CLAUDE.md section 2 (connector signed out)."
  }
 ]
