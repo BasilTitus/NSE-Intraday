@@ -21,7 +21,7 @@ except ImportError:  # laptop-only plugin; cloud sessions only need the helpers 
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 UA = {"User-Agent": "Mozilla/5.0"}
-CAPITAL, LEVERAGE, MAX_LOSS, RR_NET = 21016, 5, 2000, 1.5
+CAPITAL, LEVERAGE, MAX_LOSS, RR_NET = 21597, 5, 2000, 1.5
 PMIN, PMAX = 50, 1500
 
 
