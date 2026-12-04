@@ -322,5 +322,28 @@
   "net_pnl": -1237.76,
   "followed_plan": false,
   "notes": "SECOND trade of the day (1-trade rule waived by the user after the HINDALCO win). I said SKIP at 11:30 and 11:33: long AGAINST a Nifty -0.52% since open, stock history n=24 avg +11, pressure MIXED, resistance 381.80-382.00 capped the target, best version 1.18x (below 1.5x). User bought 288 @376.00 at 11:39, SL+TGT SL 372.00 / TGT 380.00 (~0.86x). ETERNAL topped 378.30 at 11:30 and slid with the Nifty. Charges estimated per CLAUDE.md section 2 (connector signed out)."
+ },
+ {
+  "date": "2026-12-04",
+  "symbol": "MOTHERSON.NS",
+  "setup": "VWAP rejection (short), signal 09:55",
+  "call_quality": "COIN TOSS",
+  "side": "short",
+  "product": "MIS",
+  "qty": 634,
+  "entry_fill": 165.1,
+  "stop": 166.5,
+  "target": 164.0,
+  "time_exit": "15:00",
+  "planned_net_loss": 972,
+  "planned_net_profit": 613,
+  "est_charges": 84,
+  "exit_fill": null,
+  "exit_reason": null,
+  "gross_pnl": null,
+  "actual_charges": null,
+  "net_pnl": null,
+  "followed_plan": null,
+  "notes": "Rule pick 09:56 (6 stocks short; Nifty -0.15% FLAT; history n=29 avg +179, net-win 59%; pressure sell 57% MIXED). Ticket 636 @165.20, SL-M 166.05, T1 163.55. User sold 634 @165.10 at 09:59 (Groww screenshot), SL+TGT SL 166.50 / TGT 164.00 (~0.63x net, below 1.5x; user choice). 10:05 Nifty V-reversal (25,457 -> 25,678); I gave an exit trigger (5-min close above 165.20), it fired at 10:15 (~165.40) and the user held; stock then fell to 164.14 on heavy selling (2.6M shares 10:35-10:37) while the Nifty rose to +0.46%. Logged from a cloud session 10:53; connector signed out."
  }
 ]
