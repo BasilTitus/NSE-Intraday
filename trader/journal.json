@@ -345,5 +345,28 @@
   "net_pnl": 581.33,
   "followed_plan": true,
   "notes": "Rule pick 09:56 (6 stocks short; Nifty -0.15% FLAT; history n=29 avg +179, net-win 59%; pressure sell 57% MIXED). Ticket 636 @165.20, SL-M 166.05, T1 163.55. User sold 634 @165.10 at 09:59 (Groww screenshot), SL+TGT SL 166.50 / TGT 164.00 (~0.63x net, below 1.5x; user choice). 10:05 Nifty V-reversal (25,457 -> 25,678); I gave an exit trigger (5-min close above 165.20), it fired at 10:15 (~165.40) and the user held; stock then fell to 164.14 on heavy selling (2.6M shares 10:35-10:37) while the Nifty rose to +0.46%. Logged from a cloud session 10:53; connector signed out. Target filled before the stop was moved. Charges estimated per CLAUDE.md section 2."
+ },
+ {
+  "date": "2026-12-07",
+  "symbol": "ADANIENSOL.NS",
+  "setup": "Short opening-range break, signal 10:05",
+  "call_quality": "COIN TOSS",
+  "side": "short",
+  "product": "MIS",
+  "qty": 80,
+  "entry_fill": 1339.6,
+  "stop": 1346.5,
+  "target": 1325.05,
+  "time_exit": "15:00",
+  "planned_net_loss": 638,
+  "planned_net_profit": 1078,
+  "est_charges": 86,
+  "exit_fill": 1346.5,
+  "exit_reason": "stop hit: SL-M BUY 80 (user report ~11:10; fill price assumed at trigger 1346.50, confirm from Groww screenshot)",
+  "gross_pnl": -552.0,
+  "actual_charges": 85.72,
+  "net_pnl": -637.72,
+  "followed_plan": true,
+  "notes": "10:07 conditional call (take only if Nifty 5-min close <25,720 and price >1337); 10:10 Nifty closed 25,715.65, 10:16 TAKE re-cut: SELL 80 @1339, SL-M 1346.50 (above 10:00-10:05 lower highs), T 1325.05. History n=33 avg +202, pressure 71% sell AGREES. User sold 80 @1339.60 at 10:19 (Groww screenshot), placed SL and target as separate orders. Stock boxed 1338.2-1345.5 from 10:15 (four tests of 1338, held); Nifty bounced to 25,760 then flat. 11:10 bar broke the box top on 33k shares (biggest bar since 09:15) to 1354.9; stop filled. Stop sat ~1 rupee above the box ceiling 1345.5 (flagged at 11:03). Earlier TATACONSUM long (09:48 call) was skipped by the user and would have stopped out. Charges estimated per CLAUDE.md section 2; connector signed out."
  }
 ]
