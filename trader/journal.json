@@ -355,18 +355,18 @@
   "product": "MIS",
   "qty": 80,
   "entry_fill": 1339.6,
-  "stop": 1346.5,
+  "stop": 1352.0,
   "target": 1325.05,
   "time_exit": "15:00",
-  "planned_net_loss": 638,
+  "planned_net_loss": 1078,
   "planned_net_profit": 1078,
   "est_charges": 86,
-  "exit_fill": 1346.5,
-  "exit_reason": "stop hit: SL-M BUY 80 (user report ~11:10; fill price assumed at trigger 1346.50, confirm from Groww screenshot)",
-  "gross_pnl": -552.0,
-  "actual_charges": 85.72,
-  "net_pnl": -637.72,
+  "exit_fill": 1352.2,
+  "exit_reason": "stop hit: BUY SL 80 filled avg 1352.20 (~11:10; Groww screenshot). User had set the SL at ~1352 (the 10:07 ticket level), not the 10:16 re-cut 1346.50; no target order was placed.",
+  "gross_pnl": -1008.0,
+  "actual_charges": 85.75,
+  "net_pnl": -1093.75,
   "followed_plan": true,
-  "notes": "10:07 conditional call (take only if Nifty 5-min close <25,720 and price >1337); 10:10 Nifty closed 25,715.65, 10:16 TAKE re-cut: SELL 80 @1339, SL-M 1346.50 (above 10:00-10:05 lower highs), T 1325.05. History n=33 avg +202, pressure 71% sell AGREES. User sold 80 @1339.60 at 10:19 (Groww screenshot), placed SL and target as separate orders. Stock boxed 1338.2-1345.5 from 10:15 (four tests of 1338, held); Nifty bounced to 25,760 then flat. 11:10 bar broke the box top on 33k shares (biggest bar since 09:15) to 1354.9; stop filled. Stop sat ~1 rupee above the box ceiling 1345.5 (flagged at 11:03). Earlier TATACONSUM long (09:48 call) was skipped by the user and would have stopped out. Charges estimated per CLAUDE.md section 2; connector signed out."
+  "notes": "10:07 conditional call (take only if Nifty 5-min close <25,720 and price >1337); 10:10 Nifty closed 25,715.65, 10:16 TAKE re-cut: SELL 80 @1339, SL-M 1346.50 (above 10:00-10:05 lower highs), T 1325.05. History n=33 avg +202, pressure 71% sell AGREES. User sold 80 @1339.60 at 10:19 (Groww screenshot), placed SL and target as separate orders. Stock boxed 1338.2-1345.5 from 10:15 (four tests of 1338, held); Nifty bounced to 25,760 then flat. 11:10 bar broke the box top on 33k shares (biggest bar since 09:15) to 1354.9; stop filled. Stop sat ~1 rupee above the box ceiling 1345.5 (flagged at 11:03). Earlier TATACONSUM long (09:48 call) was skipped by the user and would have stopped out. Charges estimated per CLAUDE.md section 2; connector signed out. Correction 11:20 from Groww screenshot: SL order (placed 10:24) filled 1352.20, so the actual stop was the 10:07 level (~1352), not 1346.50; at 1346.50 the loss would have been ~-638, the wider stop cost ~Rs 400 more (both would have filled on the 11:10 breakout). Only entry + SL orders existed, so no leftover target order."
  }
 ]

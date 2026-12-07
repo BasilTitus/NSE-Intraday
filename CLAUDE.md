@@ -2,8 +2,8 @@
 
 ## 1. Account & Capital Constraints
 - Broker: Groww (Equity Intraday / MIS only; no F&O or MTF).
-- Total Capital: ₹20,959 INR (2026-12-07: ₹21,597 + ADANIENSOL short stopped net −637.72 (gross −552 − est. charges 85.72, fill assumed at trigger 1346.50); Groww connector signed out since 12-03, confirm clear_cash next session); update after each day).
-- Max Leverage: 5x MIS margin (₹1,04,795 max position value = 5 × current balance), strictly restricted to liquid NSE stocks (Nifty 50 / Nifty 100) with no T2T/ESM restrictions.
+- Total Capital: ₹20,503 INR (2026-12-07: ₹21,597 + ADANIENSOL short stopped net −1,093.75 (gross −1,008 − est. charges 85.75, SL filled 1352.20); Groww connector signed out since 12-03, confirm clear_cash next session); update after each day).
+- Max Leverage: 5x MIS margin (₹1,02,515 max position value = 5 × current balance), strictly restricted to liquid NSE stocks (Nifty 50 / Nifty 100) with no T2T/ESM restrictions.
 - Stock Price Filter: Only scan stocks priced between ₹50 and ₹1,500 so position sizing allows granular share quantities and clean stop-loss placement.
 - Max Risk Per Trade: 10% of total capital = ₹2,000 INR max loss per trade (inclusive of charges). This is a ceiling: the stop is placed by the chart (exit plan), not widened to use the full ₹2,000.
 - Position Size: Default to the full ₹1,00,000 (5x) unless the stop distance would push the loss above ₹2,000, in which case reduce quantity.
