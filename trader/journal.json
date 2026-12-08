@@ -368,5 +368,28 @@
   "net_pnl": -1093.75,
   "followed_plan": true,
   "notes": "10:07 conditional call (take only if Nifty 5-min close <25,720 and price >1337); 10:10 Nifty closed 25,715.65, 10:16 TAKE re-cut: SELL 80 @1339, SL-M 1346.50 (above 10:00-10:05 lower highs), T 1325.05. History n=33 avg +202, pressure 71% sell AGREES. User sold 80 @1339.60 at 10:19 (Groww screenshot), placed SL and target as separate orders. Stock boxed 1338.2-1345.5 from 10:15 (four tests of 1338, held); Nifty bounced to 25,760 then flat. 11:10 bar broke the box top on 33k shares (biggest bar since 09:15) to 1354.9; stop filled. Stop sat ~1 rupee above the box ceiling 1345.5 (flagged at 11:03). Earlier TATACONSUM long (09:48 call) was skipped by the user and would have stopped out. Charges estimated per CLAUDE.md section 2; connector signed out. Correction 11:20 from Groww screenshot: SL order (placed 10:24) filled 1352.20, so the actual stop was the 10:07 level (~1352), not 1346.50; at 1346.50 the loss would have been ~-638, the wider stop cost ~Rs 400 more (both would have filled on the 11:10 breakout). Only entry + SL orders existed, so no leftover target order."
+ },
+ {
+  "date": "2026-12-08",
+  "symbol": "VBL.NS",
+  "setup": "Long opening-range break, signal 09:55",
+  "call_quality": "COIN TOSS",
+  "side": "long",
+  "product": "MIS",
+  "qty": 229,
+  "entry_fill": 446.35,
+  "stop": 442.9,
+  "target": 450.85,
+  "time_exit": "15:00",
+  "planned_net_loss": 873,
+  "planned_net_profit": 946,
+  "est_charges": 84,
+  "exit_fill": 442.9,
+  "exit_reason": "stop hit: SELL SL 229 filled avg 442.90 (~12:15; Groww screenshot)",
+  "gross_pnl": -790.05,
+  "actual_charges": 83.12,
+  "net_pnl": -873.17,
+  "followed_plan": true,
+  "notes": "10:13 TAKE (picked over the scanner's MOTHERSON: evidence +3, history n=29 avg +189 stop 24%, pressure 81% buy AGREES, Nifty +0.39% WITH, 09:50-09:55 breakout on 331k/454k shares, bull flag 445.5-447.2). Ticket BUY 229 @446.30, SL-M 443.90, T 450.85 (risk 633 / reward 958). User bought 229 @446.35 at 10:15 and set SL+TGT with SL 442.90 (1 rupee below ticket; 1.08x net at 450.85); I flagged it and offered 443.90/450.85 or 442.90/452.45; not confirmed. Flag held to 10:50, 10:55 broke the flag low on 73k; drifted to VWAP ~444 on fading volume while the Nifty rose to +0.96% (26,142); 11:45 false breakout to 447.0 on 331k reversed; 12:05 broke VWAP, 12:15-12:20 sold off on 84k/88k to 441.30 as the Nifty fell back to +0.38%. Stop filled 442.90. Skipped signals at 11:15: CANBK top pick stopped (-1,777), ITC short would have stopped (-338); ITC long, DLF, TATACONSUM alternatives were +444 to +623 open. User asked to lower the stop at 10:5x; I said no. Charges estimated per CLAUDE.md section 2; connector signed out."
  }
 ]
