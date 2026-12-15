@@ -391,5 +391,28 @@
   "net_pnl": -873.17,
   "followed_plan": true,
   "notes": "10:13 TAKE (picked over the scanner's MOTHERSON: evidence +3, history n=29 avg +189 stop 24%, pressure 81% buy AGREES, Nifty +0.39% WITH, 09:50-09:55 breakout on 331k/454k shares, bull flag 445.5-447.2). Ticket BUY 229 @446.30, SL-M 443.90, T 450.85 (risk 633 / reward 958). User bought 229 @446.35 at 10:15 and set SL+TGT with SL 442.90 (1 rupee below ticket; 1.08x net at 450.85); I flagged it and offered 443.90/450.85 or 442.90/452.45; not confirmed. Flag held to 10:50, 10:55 broke the flag low on 73k; drifted to VWAP ~444 on fading volume while the Nifty rose to +0.96% (26,142); 11:45 false breakout to 447.0 on 331k reversed; 12:05 broke VWAP, 12:15-12:20 sold off on 84k/88k to 441.30 as the Nifty fell back to +0.38%. Stop filled 442.90. Skipped signals at 11:15: CANBK top pick stopped (-1,777), ITC short would have stopped (-338); ITC long, DLF, TATACONSUM alternatives were +444 to +623 open. User asked to lower the stop at 10:5x; I said no. Charges estimated per CLAUDE.md section 2; connector signed out."
+ },
+ {
+  "date": "2026-12-15",
+  "symbol": "INFY.NS",
+  "setup": "VWAP rejection (short), signal 10:15",
+  "call_quality": "COIN TOSS",
+  "side": "short",
+  "product": "MIS",
+  "qty": 80,
+  "entry_fill": 1170.5,
+  "stop": 1181.0,
+  "target": 1160.0,
+  "time_exit": "15:00",
+  "planned_net_loss": 920,
+  "planned_net_profit": 760,
+  "est_charges": 82,
+  "exit_fill": 1181.0,
+  "exit_reason": "stop hit: BUY SL 80 filled avg 1181.00 (~11:1x; Groww screenshot 11:25)",
+  "gross_pnl": -840.0,
+  "actual_charges": 80.29,
+  "net_pnl": -920.29,
+  "followed_plan": false,
+  "notes": "10:25 TAKE: history n=32 target 38% stop 31% avg +185, daily downtrend (1261 -> 1170, broke 12-14 low 1179.4), lower highs under VWAP, Nifty -0.60% WITH. Ticket SELL 83 @1170.00, SL-M 1174.65, T 1160.55 (risk 468 / reward 703). User sold 80 @1170.50 at 10:27 with SL 1181.00 / TGT 1160.00 (0.83x); I asked to move SL to 1174.65 (risk 412). 10:40 broke the morning highs on 169k shares while the Nifty fell; steady climb on 65-109k bars to 1179+ (relative strength, likely IT buying); I said exit at 10:45 (plan stop passed) and 11:08; SL 1181 filled. Third trade in a row where the entered stop differed from the ticket (ADANIENSOL, VBL, INFY). Earlier today IRFC limit 78.20 never filled (high 78.15) and IRFC went to 77.65. Charges estimated; connector signed out. Trades 12-09 (HINDZINC long, likely stopped 548.60 ~ -856), 12-10, 12-11, 12-14 not yet reported/logged."
  }
 ]

@@ -2,8 +2,8 @@
 
 ## 1. Account & Capital Constraints
 - Broker: Groww (Equity Intraday / MIS only; no F&O or MTF).
-- Total Capital: ₹19,630 INR (2026-12-08: ₹20,503 + VBL long stopped net −873.17 (gross −790.05 − est. charges 83.12, SL filled 442.90); Groww connector signed out since 12-03, confirm clear_cash next session); update after each day).
-- Max Leverage: 5x MIS margin (₹98,150 max position value = 5 × current balance), strictly restricted to liquid NSE stocks (Nifty 50 / Nifty 100) with no T2T/ESM restrictions.
+- Total Capital: ₹18,710 INR PROVISIONAL (2026-12-15: ₹19,630 + INFY short stopped net −920.06 (SL filled 1181.00); EXCLUDES unlogged trades 12-09 HINDZINC long (likely stopped ~−856), 12-10, 12-11, 12-14 — get the user's results or the Groww balance (connector signed out since 12-03) and correct); update after each day).
+- Max Leverage: 5x MIS margin (₹93,550 max position value = 5 × current balance), strictly restricted to liquid NSE stocks (Nifty 50 / Nifty 100) with no T2T/ESM restrictions.
 - Stock Price Filter: Only scan stocks priced between ₹50 and ₹1,500 so position sizing allows granular share quantities and clean stop-loss placement.
 - Max Risk Per Trade: 10% of total capital = ₹2,000 INR max loss per trade (inclusive of charges). This is a ceiling: the stop is placed by the chart (exit plan), not widened to use the full ₹2,000.
 - Position Size: Default to the full ₹1,00,000 (5x) unless the stop distance would push the loss above ₹2,000, in which case reduce quantity.
